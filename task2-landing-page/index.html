@@ -1,311 +1,797 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WebDev Projects — Build a Stunning Landing Page</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FlowDesk — The Smarter Way to Manage Your Work</title>
+<meta name="description" content="FlowDesk is the all-in-one productivity platform trusted by 50,000+ teams worldwide."/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
 </head>
 <body>
 
-  <!-- ── NAVBAR ── -->
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#home" class="nav-logo">
-        <span class="logo-icon">&#60;/&#62;</span> WebDev Projects
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#home"     class="nl">Home</a>
-        <a href="#features" class="nl">Features</a>
-        <a href="#learn"    class="nl">Learn</a>
-        <a href="#demo"     class="nl">Demo</a>
-        <a href="#contact"  class="nl nl-cta">Contact</a>
-      </nav>
-      <button class="burger" id="burger" aria-label="menu">
-        <span></span><span></span><span></span>
+<!-- ▓▓ ANNOUNCEMENT BAR ▓▓ -->
+<div class="announce-bar" id="announceBar">
+  <p>🎉 <strong>FlowDesk 3.0 is here</strong> — AI-powered task automation. <a href="#pricing">Try it free →</a></p>
+  <button class="announce-close" id="announceClose" aria-label="Close">✕</button>
+</div>
+
+<!-- ▓▓ NAVBAR ▓▓ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="#home" class="nav-logo">
+      <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="8" fill="#6366f1"/>
+        <rect x="7" y="7" width="6" height="6" rx="2" fill="white"/>
+        <rect x="15" y="7" width="6" height="6" rx="2" fill="white" opacity=".6"/>
+        <rect x="7" y="15" width="6" height="6" rx="2" fill="white" opacity=".6"/>
+        <rect x="15" y="15" width="6" height="6" rx="2" fill="white"/>
+      </svg>
+      FlowDesk
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features" class="nl">Features</a>
+      <a href="#how"      class="nl">How it Works</a>
+      <a href="#pricing"  class="nl">Pricing</a>
+      <a href="#testimonials" class="nl">Reviews</a>
+      <a href="#faq"      class="nl">FAQ</a>
+      <div class="nl-divider"></div>
+      <a href="#" class="nl nl-login">Log in</a>
+      <a href="#pricing" class="nl nl-cta">Start Free Trial</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ▓▓ HERO ▓▓ -->
+<section class="hero" id="home">
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-orb orb-3"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-wrap">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Rated #1 Productivity Tool 2026 &nbsp;·&nbsp; Product Hunt
+      </div>
+      <h1 class="hero-h1">
+        The Smarter Way<br/>
+        to <span class="h1-grad">Manage Your Work</span>
+      </h1>
+      <p class="hero-p">
+        FlowDesk brings tasks, docs, chat, and analytics into one beautiful workspace.
+        Stop switching apps. Start shipping faster.
+      </p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn-primary btn-lg">
+          Start for Free
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="btn-video" id="playDemo">
+          <span class="play-ring">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </span>
+          Watch Demo (2 min)
+        </button>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-avatars">
+          <img src="https://i.pravatar.cc/32?img=1" alt="user"/>
+          <img src="https://i.pravatar.cc/32?img=2" alt="user"/>
+          <img src="https://i.pravatar.cc/32?img=3" alt="user"/>
+          <img src="https://i.pravatar.cc/32?img=4" alt="user"/>
+          <img src="https://i.pravatar.cc/32?img=5" alt="user"/>
+        </div>
+        <div class="trust-text">
+          <div class="trust-stars">★★★★★</div>
+          <span>Loved by <strong>50,000+</strong> teams worldwide</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard mockup -->
+    <div class="hero-visual">
+      <div class="dash-mock">
+        <div class="dm-sidebar">
+          <div class="dms-logo"></div>
+          <div class="dms-item dms-active"></div>
+          <div class="dms-item"></div>
+          <div class="dms-item"></div>
+          <div class="dms-item"></div>
+          <div class="dms-item"></div>
+        </div>
+        <div class="dm-main">
+          <div class="dm-topbar">
+            <div class="dmt-title"></div>
+            <div class="dmt-btn"></div>
+          </div>
+          <div class="dm-stats">
+            <div class="dms-card dms-c1">
+              <div class="dms-num">28</div>
+              <div class="dms-lbl">Tasks Done</div>
+              <div class="dms-bar"><div class="dms-fill" style="width:70%"></div></div>
+            </div>
+            <div class="dms-card dms-c2">
+              <div class="dms-num">94%</div>
+              <div class="dms-lbl">On Track</div>
+              <div class="dms-bar"><div class="dms-fill" style="width:94%"></div></div>
+            </div>
+            <div class="dms-card dms-c3">
+              <div class="dms-num">12</div>
+              <div class="dms-lbl">Active</div>
+              <div class="dms-bar"><div class="dms-fill" style="width:48%"></div></div>
+            </div>
+          </div>
+          <div class="dm-tasks">
+            <div class="dmt-row dmt-done"><span class="dmt-check done"></span><div class="dmt-line"></div><span class="dmt-tag green">Done</span></div>
+            <div class="dmt-row dmt-inprog"><span class="dmt-check prog"></span><div class="dmt-line"></div><span class="dmt-tag blue">In Progress</span></div>
+            <div class="dmt-row"><span class="dmt-check"></span><div class="dmt-line short"></div><span class="dmt-tag gray">Todo</span></div>
+            <div class="dmt-row"><span class="dmt-check"></span><div class="dmt-line"></div><span class="dmt-tag gray">Todo</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- floating notification -->
+      <div class="dash-notif">
+        <span>✅</span>
+        <div>
+          <strong>Sprint completed!</strong>
+          <small>All 12 tasks shipped on time</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ LOGOS ▓▓ -->
+<section class="logos-sec">
+  <div class="wrap">
+    <p class="logos-label">Trusted by teams at</p>
+    <div class="logos-row">
+      <div class="logo-item">Stripe</div>
+      <div class="logo-item">Notion</div>
+      <div class="logo-item">Vercel</div>
+      <div class="logo-item">Linear</div>
+      <div class="logo-item">Figma</div>
+      <div class="logo-item">GitHub</div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ STATS ▓▓ -->
+<section class="stats-sec">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-item rv">
+        <strong class="stat-n counter" data-target="50000">0</strong><span class="stat-suffix">+</span>
+        <span class="stat-l">Teams using FlowDesk</span>
+      </div>
+      <div class="stat-item rv">
+        <strong class="stat-n counter" data-target="98">0</strong><span class="stat-suffix">%</span>
+        <span class="stat-l">Customer satisfaction</span>
+      </div>
+      <div class="stat-item rv">
+        <strong class="stat-n counter" data-target="3">0</strong><span class="stat-suffix">x</span>
+        <span class="stat-l">Faster task delivery</span>
+      </div>
+      <div class="stat-item rv">
+        <strong class="stat-n counter" data-target="12">0</strong><span class="stat-suffix">M+</span>
+        <span class="stat-l">Tasks completed this month</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ FEATURES ▓▓ -->
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Features</span>
+      <h2 class="sec-h2 rv">Everything your team needs,<br/>nothing you don't</h2>
+      <p class="sec-sub rv">FlowDesk replaces 5+ tools with one unified workspace — built for speed, built for teams.</p>
+    </div>
+
+    <div class="features-layout">
+      <!-- big feature left -->
+      <div class="feat-big rv">
+        <div class="fb-visual">
+          <div class="kanban-board">
+            <div class="kb-col">
+              <div class="kb-head kb-todo">Todo</div>
+              <div class="kb-card"><div class="kc-bar w70"></div><div class="kc-bar w50"></div><span class="kc-tag gray">Design</span></div>
+              <div class="kb-card"><div class="kc-bar w60"></div><div class="kc-bar w40"></div><span class="kc-tag gray">Backend</span></div>
+            </div>
+            <div class="kb-col">
+              <div class="kb-head kb-prog">In Progress</div>
+              <div class="kb-card kb-active"><div class="kc-bar w80"></div><div class="kc-bar w55"></div><span class="kc-tag blue">Frontend</span></div>
+              <div class="kb-card"><div class="kc-bar w65"></div><div class="kc-bar w45"></div><span class="kc-tag blue">API</span></div>
+            </div>
+            <div class="kb-col">
+              <div class="kb-head kb-done">Done</div>
+              <div class="kb-card"><div class="kc-bar w75"></div><div class="kc-bar w50"></div><span class="kc-tag green">Shipped ✓</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="fb-text">
+          <span class="feat-num">01</span>
+          <h3>Visual Task Boards</h3>
+          <p>Drag-and-drop Kanban boards that keep everyone aligned. See exactly what's in progress, what's blocked, and what's shipped — in real time.</p>
+          <ul class="feat-list">
+            <li>✓ Custom columns & workflows</li>
+            <li>✓ Priority labels & due dates</li>
+            <li>✓ Auto-archive completed tasks</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- small feature cards grid -->
+      <div class="feat-small-grid">
+        <div class="feat-sm rv">
+          <div class="fsm-icon" style="--ic:#6366f1;--icb:rgba(99,102,241,.1)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h4>Team Chat</h4>
+          <p>Real-time messaging, threads, and file sharing — all inside your workspace.</p>
+        </div>
+        <div class="feat-sm rv">
+          <div class="fsm-icon" style="--ic:#06b6d4;--icb:rgba(6,182,212,.1)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="15" x2="11" y2="15"/></svg>
+          </div>
+          <h4>Docs & Wikis</h4>
+          <p>Write, edit and share documents together. Link tasks directly to docs.</p>
+        </div>
+        <div class="feat-sm rv">
+          <div class="fsm-icon" style="--ic:#10b981;--icb:rgba(16,185,129,.1)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h4>Analytics</h4>
+          <p>Live dashboards showing sprint velocity, burndown charts, and team output.</p>
+        </div>
+        <div class="feat-sm rv">
+          <div class="fsm-icon" style="--ic:#f59e0b;--icb:rgba(245,158,11,.1)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M16.24 7.76a6 6 0 0 1 0 8.49M4.93 4.93a10 10 0 0 0 0 14.14M7.76 7.76a6 6 0 0 0 0 8.49"/></svg>
+          </div>
+          <h4>Integrations</h4>
+          <p>Connect GitHub, Slack, Jira, Figma and 100+ apps with one click.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ HOW IT WORKS ▓▓ -->
+<section class="section section-alt" id="how">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">How it Works</span>
+      <h2 class="sec-h2 rv">Up and running in 3 minutes</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card rv">
+        <div class="step-num">01</div>
+        <div class="step-icon">🏗️</div>
+        <h3>Create your workspace</h3>
+        <p>Sign up free and create a workspace for your team. No credit card required. Takes 30 seconds.</p>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-card rv">
+        <div class="step-num">02</div>
+        <div class="step-icon">👥</div>
+        <h3>Invite your team</h3>
+        <p>Add teammates with one click. Set roles, permissions, and customise their access in seconds.</p>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-card rv">
+        <div class="step-num">03</div>
+        <div class="step-icon">🚀</div>
+        <h3>Start shipping faster</h3>
+        <p>Create tasks, assign owners, set deadlines, and track progress on a beautiful live board.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ PRICING ▓▓ -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Pricing</span>
+      <h2 class="sec-h2 rv">Simple, transparent pricing</h2>
+      <p class="sec-sub rv">Start free, upgrade when you're ready. No hidden fees, no surprises.</p>
+    </div>
+
+    <!-- billing toggle -->
+    <div class="billing-toggle rv">
+      <span id="lblMonthly" class="tgl-label tgl-active">Monthly</span>
+      <button class="tgl-btn" id="billingToggle" role="switch" aria-checked="false">
+        <span class="tgl-thumb"></span>
       </button>
+      <span id="lblAnnual" class="tgl-label">Annual <span class="save-badge">Save 25%</span></span>
     </div>
-  </header>
 
-  <!-- ── HERO ── -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="hb-blob hb-b1"></div>
-      <div class="hb-blob hb-b2"></div>
-      <div class="hb-grid"></div>
-    </div>
-    <div class="hero-wrap">
+    <div class="pricing-grid">
 
-      <!-- left -->
-      <div class="hero-left">
-        <div class="hero-tag">
-          <span class="tag-dot"></span> Task 2 — CodSoft Internship
+      <div class="price-card rv">
+        <div class="pc-top">
+          <h3>Starter</h3>
+          <p>For individuals &amp; freelancers</p>
         </div>
-        <h1 class="hero-h1">
-          Build a Stunning<br/>
-          <span class="h1-accent">Landing Page</span><br/>
-          with HTML &amp; CSS
-        </h1>
-        <p class="hero-sub">
-          A beginner-friendly web development project to practice layout design,
-          sections, spacing, colors, and modern UI styling.
-        </p>
-        <div class="hero-cta">
-          <a href="#demo" class="btn-primary">View Demo</a>
-          <a href="#learn" class="btn-ghost">Start Learning</a>
+        <div class="pc-price">
+          <span class="pc-currency">$</span>
+          <span class="pc-amount" data-monthly="0" data-annual="0">0</span>
+          <span class="pc-period">/month</span>
         </div>
-        <div class="hero-pills">
-          <span>HTML5</span><span>CSS3</span><span>Flexbox</span>
-          <span>Grid</span><span>Responsive</span>
-        </div>
+        <ul class="pc-features">
+          <li><span class="pf-check">✓</span> Up to 3 projects</li>
+          <li><span class="pf-check">✓</span> 5 team members</li>
+          <li><span class="pf-check">✓</span> 1 GB storage</li>
+          <li><span class="pf-check">✓</span> Basic analytics</li>
+          <li class="pf-no"><span class="pf-x">✗</span> AI features</li>
+          <li class="pf-no"><span class="pf-x">✗</span> Priority support</li>
+        </ul>
+        <a href="#" class="btn-outline-card">Get Started Free</a>
       </div>
 
-      <!-- right — illustrated code window -->
-      <div class="hero-right">
-        <div class="code-window">
-          <div class="cw-bar">
-            <span class="cw-dot cw-red"></span>
-            <span class="cw-dot cw-yellow"></span>
-            <span class="cw-dot cw-green"></span>
-            <span class="cw-title">index.html</span>
-          </div>
-          <div class="cw-body">
-            <p><span class="ct-tag">&lt;!DOCTYPE</span> <span class="ct-attr">html</span><span class="ct-tag">&gt;</span></p>
-            <p><span class="ct-tag">&lt;html</span> <span class="ct-attr">lang</span>=<span class="ct-str">"en"</span><span class="ct-tag">&gt;</span></p>
-            <p class="cw-indent"><span class="ct-tag">&lt;head&gt;</span></p>
-            <p class="cw-indent2"><span class="ct-tag">&lt;title&gt;</span><span class="ct-txt">Landing Page</span><span class="ct-tag">&lt;/title&gt;</span></p>
-            <p class="cw-indent"><span class="ct-tag">&lt;/head&gt;</span></p>
-            <p class="cw-indent"><span class="ct-tag">&lt;body&gt;</span></p>
-            <p class="cw-indent2"><span class="ct-com">&lt;!-- Hero Section --&gt;</span></p>
-            <p class="cw-indent2"><span class="ct-tag">&lt;section</span> <span class="ct-attr">class</span>=<span class="ct-str">"hero"</span><span class="ct-tag">&gt;</span></p>
-            <p class="cw-indent3"><span class="ct-tag">&lt;h1&gt;</span><span class="ct-txt">Hello World</span><span class="ct-tag">&lt;/h1&gt;</span></p>
-            <p class="cw-indent2"><span class="ct-tag">&lt;/section&gt;</span></p>
-            <p class="cw-indent"><span class="ct-tag">&lt;/body&gt;</span></p>
-            <p><span class="ct-tag">&lt;/html&gt;</span></p>
-            <span class="cw-cursor">|</span>
-          </div>
+      <div class="price-card pc-featured rv">
+        <div class="pc-badge">Most Popular</div>
+        <div class="pc-top">
+          <h3>Pro</h3>
+          <p>For growing teams</p>
         </div>
-        <!-- stats below code window -->
-        <div class="hw-stats">
-          <div class="hw-stat"><strong>2</strong><span>Files</span></div>
-          <div class="hw-stat"><strong>100+</strong><span>Lines</span></div>
-          <div class="hw-stat"><strong>4</strong><span>Sections</span></div>
+        <div class="pc-price">
+          <span class="pc-currency">$</span>
+          <span class="pc-amount" data-monthly="19" data-annual="14">19</span>
+          <span class="pc-period">/month per user</span>
         </div>
+        <ul class="pc-features">
+          <li><span class="pf-check">✓</span> Unlimited projects</li>
+          <li><span class="pf-check">✓</span> Unlimited members</li>
+          <li><span class="pf-check">✓</span> 100 GB storage</li>
+          <li><span class="pf-check">✓</span> Advanced analytics</li>
+          <li><span class="pf-check">✓</span> AI task automation</li>
+          <li><span class="pf-check">✓</span> Priority support</li>
+        </ul>
+        <a href="#" class="btn-primary">Start 14-Day Trial</a>
+      </div>
+
+      <div class="price-card rv">
+        <div class="pc-top">
+          <h3>Enterprise</h3>
+          <p>For large organisations</p>
+        </div>
+        <div class="pc-price">
+          <span class="pc-currency"></span>
+          <span class="pc-amount" style="font-size:2rem" data-monthly="Custom" data-annual="Custom">Custom</span>
+        </div>
+        <ul class="pc-features">
+          <li><span class="pf-check">✓</span> Everything in Pro</li>
+          <li><span class="pf-check">✓</span> SSO / SAML</li>
+          <li><span class="pf-check">✓</span> Custom SLA</li>
+          <li><span class="pf-check">✓</span> Dedicated manager</li>
+          <li><span class="pf-check">✓</span> On-premise option</li>
+          <li><span class="pf-check">✓</span> 24/7 phone support</li>
+        </ul>
+        <a href="#contact" class="btn-outline-card">Talk to Sales</a>
       </div>
 
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ── ABOUT PROJECT ── -->
-  <section class="section sec-light" id="learn">
-    <div class="wrap">
-      <div class="about-layout">
-        <div class="about-text">
-          <span class="eyebrow">// About the Project</span>
-          <h2 class="sec-h2">Landing Page Project</h2>
-          <p class="sec-p">
-            A landing page is one of the best beginner web development projects because it
-            helps you apply the fundamentals of HTML and CSS in a practical way. While building
-            it, you learn how to create sections, organize content, align elements properly,
-            work with spacing, and design visually appealing layouts.
-          </p>
-          <p class="sec-p">
-            It also improves your understanding of colors, typography, buttons, boxes, and
-            overall page structure. Most importantly, it gives you the freedom to be creative
-            while building a responsive and user-friendly web page.
-          </p>
-          <div class="about-highlights">
-            <div class="ah-item">
-              <span class="ah-num">01</span>
-              <span>Structure your first real webpage with semantic HTML5</span>
-            </div>
-            <div class="ah-item">
-              <span class="ah-num">02</span>
-              <span>Style with modern CSS — flexbox, grid, variables</span>
-            </div>
-            <div class="ah-item">
-              <span class="ah-num">03</span>
-              <span>Make it responsive across all device sizes</span>
+<!-- ▓▓ TESTIMONIALS ▓▓ -->
+<section class="section section-alt" id="testimonials">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Reviews</span>
+      <h2 class="sec-h2 rv">Loved by teams everywhere</h2>
+    </div>
+
+    <div class="testimonials-wrap">
+      <div class="tslider" id="tSlider">
+
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"FlowDesk completely replaced Trello, Notion, and Slack for us. We ship 40% faster now and our team is finally on the same page. It's the best tool we've adopted in 3 years."</p>
+          <div class="tcard-author">
+            <img src="https://i.pravatar.cc/48?img=11" alt="Sarah Chen"/>
+            <div>
+              <strong>Sarah Chen</strong>
+              <span>VP Engineering, Stripe</span>
             </div>
           </div>
         </div>
-        <div class="about-visual">
-          <div class="av-card av-c1">
-            <span>📐</span>
-            <strong>HTML Structure</strong>
-            <p>Semantic layout with header, hero, sections, footer</p>
-          </div>
-          <div class="av-card av-c2">
-            <span>🎨</span>
-            <strong>CSS Styling</strong>
-            <p>Colors, typography, spacing and visual hierarchy</p>
-          </div>
-          <div class="av-card av-c3">
-            <span>📱</span>
-            <strong>Responsive</strong>
-            <p>Adapts beautifully across all screen sizes</p>
-          </div>
-          <div class="av-card av-c4">
-            <span>✨</span>
-            <strong>Animations</strong>
-            <p>Hover effects, transitions and smooth scroll</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ── FEATURES ── -->
-  <section class="section" id="features">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">// What You'll Learn</span>
-        <h2 class="sec-h2">Features &amp; Learning Outcomes</h2>
-        <p class="sec-sub">Four core skills every web developer needs, practised hands-on through this project.</p>
-      </div>
-      <div class="features-grid">
-
-        <div class="feat-card fc-1">
-          <div class="fc-icon">📐</div>
-          <h3>Structured Layouts</h3>
-          <p>Learn how to divide a webpage into meaningful sections such as header, hero, content, and footer — building real page architecture from scratch.</p>
-          <div class="fc-tag">HTML5</div>
-        </div>
-
-        <div class="feat-card fc-2">
-          <div class="fc-icon">🎨</div>
-          <h3>Styling with CSS</h3>
-          <p>Practice spacing, alignment, typography, colors, buttons, shadows, and hover effects — the building blocks of every professional UI.</p>
-          <div class="fc-tag">CSS3</div>
-        </div>
-
-        <div class="feat-card fc-3">
-          <div class="fc-icon">📱</div>
-          <h3>Responsive Design</h3>
-          <p>Understand how to make a landing page adapt beautifully across desktop, tablet, and mobile devices using media queries and flexible layouts.</p>
-          <div class="fc-tag">Responsive</div>
-        </div>
-
-        <div class="feat-card fc-4">
-          <div class="fc-icon">✨</div>
-          <h3>Creative UI Building</h3>
-          <p>Improve design thinking by combining visual hierarchy, clean layouts, and attractive components — turning code into something people actually enjoy using.</p>
-          <div class="fc-tag">UI/UX</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── DEMO CTA ── -->
-  <section class="demo-sec" id="demo">
-    <div class="wrap">
-      <div class="demo-card">
-        <div class="demo-bg-dots"></div>
-        <div class="demo-content">
-          <span class="eyebrow" style="color:#fff;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.08)">// Live Project</span>
-          <h2>See the Project Demo</h2>
-          <p>Explore how a simple HTML and CSS project can be transformed into a modern landing page design — structured, styled and ready to ship.</p>
-          <a href="#home" class="btn-white">Click Here ↗</a>
-        </div>
-        <div class="demo-preview">
-          <div class="dp-mock">
-            <div class="dp-bar"><span></span><span></span><span></span></div>
-            <div class="dp-hero"></div>
-            <div class="dp-cards">
-              <div class="dp-card"></div>
-              <div class="dp-card"></div>
-              <div class="dp-card"></div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"The onboarding was instant and the UI is absolutely stunning. Our remote team of 30 people was fully set up in under a day. The AI task suggestions alone save us hours every week."</p>
+          <div class="tcard-author">
+            <img src="https://i.pravatar.cc/48?img=22" alt="Marcus Reid"/>
+            <div>
+              <strong>Marcus Reid</strong>
+              <span>CTO, Vercel</span>
             </div>
-            <div class="dp-footer"></div>
           </div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"I've tried every project management tool out there. FlowDesk is the first one my team actually kept using after the first week. The analytics dashboard is a game changer."</p>
+          <div class="tcard-author">
+            <img src="https://i.pravatar.cc/48?img=33" alt="Priya Nair"/>
+            <div>
+              <strong>Priya Nair</strong>
+              <span>Product Lead, Linear</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p>"Switched from Jira 6 months ago and never looked back. The kanban boards are the cleanest I've seen. Customer support responds in under 2 hours. Absolutely worth every penny."</p>
+          <div class="tcard-author">
+            <img src="https://i.pravatar.cc/48?img=44" alt="David Park"/>
+            <div>
+              <strong>David Park</strong>
+              <span>Engineering Manager, Figma</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tslider-controls">
+        <button class="tsl-btn" id="tPrev" aria-label="Previous">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="tsl-dots" id="tDots">
+          <button class="tdot tdot-active" data-i="0"></button>
+          <button class="tdot" data-i="1"></button>
+          <button class="tdot" data-i="2"></button>
+          <button class="tdot" data-i="3"></button>
+        </div>
+        <button class="tsl-btn" id="tNext" aria-label="Next">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ FAQ ▓▓ -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">FAQ</span>
+      <h2 class="sec-h2 rv">Common questions</h2>
+    </div>
+    <div class="faq-list rv">
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Is there a free plan?
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>Yes! Our Starter plan is completely free forever, with no credit card required. You get up to 3 projects, 5 team members, and 1 GB of storage. Upgrade anytime to unlock unlimited everything.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Can I cancel my subscription anytime?
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>Absolutely. You can cancel at any time from your account settings with no questions asked. If you cancel a paid plan, you'll continue to have access until the end of your billing period.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          How does the 14-day free trial work?
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>Start your Pro trial with no credit card needed. You get full access to all Pro features for 14 days. After the trial, choose a plan or automatically revert to the free Starter tier — your data is never deleted.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Does FlowDesk integrate with our existing tools?
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>Yes. FlowDesk integrates with 100+ tools including GitHub, Slack, Jira, Figma, Google Drive, Notion, Zapier, and more. All integrations are available on the Pro plan. Enterprise customers get custom integration support.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Is my data secure?
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>Security is our top priority. FlowDesk is SOC 2 Type II certified, GDPR compliant, and uses AES-256 encryption at rest and TLS 1.3 in transit. All data is backed up daily and stored in ISO 27001 certified data centres.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ▓▓ CONTACT / CTA ▓▓ -->
+<section class="cta-section" id="contact">
+  <div class="wrap">
+    <div class="cta-card rv">
+      <div class="cta-left">
+        <h2>Ready to get started?</h2>
+        <p>Join 50,000+ teams who have already made the switch. Set up your workspace in under 3 minutes.</p>
+        <div class="cta-form" id="ctaForm">
+          <div class="cta-input-wrap">
+            <input type="email" id="ctaEmail" placeholder="Enter your work email" autocomplete="email"/>
+            <button type="button" class="btn-primary" id="ctaSubmit">
+              Get Started Free
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <p class="cta-note" id="ctaMsg">No credit card required · Free forever plan available</p>
+        </div>
+      </div>
+      <div class="cta-right">
+        <div class="cta-features">
+          <div class="ctaf"><span>✓</span> 14-day Pro trial, no card needed</div>
+          <div class="ctaf"><span>✓</span> Migrate from Jira/Trello in 1 click</div>
+          <div class="ctaf"><span>✓</span> 24/7 onboarding support</div>
+          <div class="ctaf"><span>✓</span> Cancel anytime, keep your data</div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ── CONTACT ── -->
-  <section class="section sec-light" id="contact">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">// Get in Touch</span>
-        <h2 class="sec-h2">Let's Connect</h2>
-      </div>
-      <div class="contact-strip">
-        <div class="cs-item">
-          <span class="cs-icon">✉️</span>
-          <div>
-            <small>Email</small>
-            <strong>ujjwal.kumar.official16@gmail.com</strong>
-          </div>
-        </div>
-        <div class="cs-item">
-          <span class="cs-icon">💼</span>
-          <div>
-            <small>LinkedIn</small>
-            <strong>ujjwal-kumar-993068369</strong>
-          </div>
-        </div>
-        <div class="cs-item">
-          <span class="cs-icon">🐙</span>
-          <div>
-            <small>GitHub</small>
-            <strong>ujjwalkr4010-coder</strong>
-          </div>
+<!-- ▓▓ FOOTER ▓▓ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#6366f1"/>
+            <rect x="7" y="7" width="6" height="6" rx="2" fill="white"/>
+            <rect x="15" y="7" width="6" height="6" rx="2" fill="white" opacity=".6"/>
+            <rect x="7" y="15" width="6" height="6" rx="2" fill="white" opacity=".6"/>
+            <rect x="15" y="15" width="6" height="6" rx="2" fill="white"/>
+          </svg>
+          FlowDesk
+        </a>
+        <p>The smarter way to manage your work. Built for teams that ship.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">⌥</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ── FOOTER ── -->
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-inner">
-        <span class="footer-logo"><span>&#60;/&#62;</span> WebDev Projects</span>
-        <p>© 2026 WebDev Projects. All rights reserved.</p>
-        <nav class="footer-links">
-          <a href="#home">Home</a>
-          <span>|</span>
-          <a href="#demo">Demo</a>
-          <span>|</span>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#how">How it Works</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
           <a href="#contact">Contact</a>
-        </nav>
+        </div>
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <a href="#">Docs</a>
+          <a href="#">API</a>
+          <a href="#">Status</a>
+          <a href="#">Community</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+          <a href="#">Cookies</a>
+        </div>
       </div>
     </div>
-  </footer>
+    <div class="footer-bottom">
+      <p>© 2026 FlowDesk, Inc. All rights reserved.</p>
+      <p>Built with HTML &amp; CSS — CodSoft Task 2</p>
+    </div>
+  </div>
+</footer>
 
-  <script>
-    // Nav scroll
-    window.addEventListener('scroll', () => {
-      document.getElementById('nav').classList.toggle('solid', window.scrollY > 50);
-    }, { passive: true });
+<!-- ▓▓ VIDEO MODAL ▓▓ -->
+<div class="modal-overlay" id="videoModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal-video">
+      <div class="video-placeholder">
+        <div class="vp-play">▶</div>
+        <p>Product Demo Video</p>
+        <small>2 minutes · Full walkthrough</small>
+      </div>
+    </div>
+  </div>
+</div>
 
-    // Burger
-    const burger = document.getElementById('burger');
-    const navLinks = document.getElementById('navLinks');
-    burger.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-      burger.classList.toggle('open');
+<!-- ▓▓ BACK TO TOP ▓▓ -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script>
+// ── Announcement bar
+document.getElementById('announceClose').addEventListener('click', () => {
+  document.getElementById('announceBar').style.display = 'none';
+  document.getElementById('nav').style.top = '0';
+});
+
+// ── Navbar solid on scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+}, { passive: true });
+
+// ── Burger menu
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  burger.classList.toggle('open');
+});
+document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open'); burger.classList.remove('open');
+}));
+
+// ── Active nav link
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 110) cur = s.id; });
+  document.querySelectorAll('.nl').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+}, { passive: true });
+
+// ── Counter animation
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const duration = 1800;
+  const step = target / (duration / 16);
+  let current = 0;
+  const timer = setInterval(() => {
+    current = Math.min(current + step, target);
+    el.textContent = Math.floor(current).toLocaleString();
+    if (current >= target) clearInterval(timer);
+  }, 16);
+}
+const counterObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+}, { threshold: 0.5 });
+document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
+
+// ── Scroll reveal
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('in'), i * 70);
+      revObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.rv').forEach(el => revObs.observe(el));
+
+// ── Billing toggle
+const toggle = document.getElementById('billingToggle');
+let isAnnual = false;
+toggle.addEventListener('click', () => {
+  isAnnual = !isAnnual;
+  toggle.setAttribute('aria-checked', isAnnual);
+  toggle.classList.toggle('on', isAnnual);
+  document.getElementById('lblMonthly').classList.toggle('tgl-active', !isAnnual);
+  document.getElementById('lblAnnual').classList.toggle('tgl-active', isAnnual);
+  document.querySelectorAll('.pc-amount').forEach(el => {
+    const val = isAnnual ? el.dataset.annual : el.dataset.monthly;
+    if (!isNaN(val)) {
+      el.textContent = val == 0 ? '0' : val;
+    }
+  });
+});
+
+// ── Testimonials slider
+let tIdx = 0;
+const cards = document.querySelectorAll('.tcard');
+const dots = document.querySelectorAll('.tdot');
+function showSlide(n) {
+  tIdx = (n + cards.length) % cards.length;
+  cards.forEach((c, i) => c.classList.toggle('tcard-active', i === tIdx));
+  dots.forEach((d, i) => d.classList.toggle('tdot-active', i === tIdx));
+}
+showSlide(0);
+document.getElementById('tNext').addEventListener('click', () => showSlide(tIdx + 1));
+document.getElementById('tPrev').addEventListener('click', () => showSlide(tIdx - 1));
+dots.forEach(d => d.addEventListener('click', () => showSlide(parseInt(d.dataset.i))));
+// Auto-advance
+setInterval(() => showSlide(tIdx + 1), 5000);
+
+// ── FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    // close all
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
     });
-    document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      burger.classList.remove('open');
-    }));
+    if (!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
 
-    // Scroll reveal
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach((e, i) => {
-        if (e.isIntersecting) {
-          setTimeout(() => e.target.classList.add('visible'), i * 80);
-          obs.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.feat-card, .av-card, .cs-item, .about-text, .about-visual')
-      .forEach(el => { el.classList.add('fade-in'); obs.observe(el); });
-  </script>
+// ── Video modal
+document.getElementById('playDemo').addEventListener('click', () => {
+  document.getElementById('videoModal').classList.add('show');
+  document.body.style.overflow = 'hidden';
+});
+document.getElementById('modalClose').addEventListener('click', closeModal);
+document.getElementById('videoModal').addEventListener('click', e => {
+  if (e.target === document.getElementById('videoModal')) closeModal();
+});
+function closeModal() {
+  document.getElementById('videoModal').classList.remove('show');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+// ── CTA email form
+document.getElementById('ctaSubmit').addEventListener('click', () => {
+  const email = document.getElementById('ctaEmail').value.trim();
+  const msg = document.getElementById('ctaMsg');
+  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRe.test(email)) {
+    msg.textContent = '⚠ Please enter a valid work email.';
+    msg.style.color = '#f43f5e';
+    document.getElementById('ctaEmail').style.borderColor = '#f43f5e';
+    return;
+  }
+  document.getElementById('ctaEmail').value = '';
+  document.getElementById('ctaEmail').style.borderColor = '';
+  msg.textContent = '🎉 Check your inbox — your free account is ready!';
+  msg.style.color = '#10b981';
+  document.getElementById('ctaSubmit').textContent = '✓ Done!';
+  document.getElementById('ctaSubmit').style.background = '#10b981';
+  document.getElementById('ctaSubmit').style.borderColor = '#10b981';
+  setTimeout(() => {
+    msg.textContent = 'No credit card required · Free forever plan available';
+    msg.style.color = '';
+    document.getElementById('ctaSubmit').innerHTML = 'Get Started Free <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+    document.getElementById('ctaSubmit').style.background = '';
+    document.getElementById('ctaSubmit').style.borderColor = '';
+  }, 4000);
+});
+document.getElementById('ctaEmail').addEventListener('keydown', e => {
+  if (e.key === 'Enter') document.getElementById('ctaSubmit').click();
+});
+
+// ── Back to top
+document.getElementById('backTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
 </body>
 </html>
