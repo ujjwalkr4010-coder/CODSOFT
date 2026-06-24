@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Calculator — CodSoft Task 3</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- PAGE WRAPPER -->
+  <div class="page">
+
+    <!-- INTRO -->
+    <header class="intro">
+      <span class="intro-tag">Level 1 &nbsp;·&nbsp; Task 3</span>
+      <h1 class="intro-title">Calculator</h1>
+      <p class="intro-desc">
+        A modern calculator built with HTML, CSS &amp; JavaScript that performs
+        basic arithmetic through a clean, interactive UI.
+      </p>
+    </header>
+
+    <!-- CALCULATOR CARD -->
+    <main class="calc-card" id="calcCard">
+
+      <!-- DISPLAY -->
+      <div class="display" id="display">
+        <div class="display-hist" id="dispHist">0</div>
+        <div class="display-expr" id="dispExpr"></div>
+        <div class="display-result" id="dispResult">0</div>
+      </div>
+
+      <!-- BUTTON GRID -->
+      <div class="btn-grid">
+
+        <!-- Row 1 -->
+        <button class="btn btn-func"   data-action="clear"  id="btnAC">AC</button>
+        <button class="btn btn-func"   data-action="sign">+/−</button>
+        <button class="btn btn-func"   data-action="percent">%</button>
+        <button class="btn btn-op"     data-action="op" data-val="÷">÷</button>
+
+        <!-- Row 2 -->
+        <button class="btn btn-num"    data-action="num" data-val="7">7</button>
+        <button class="btn btn-num"    data-action="num" data-val="8">8</button>
+        <button class="btn btn-num"    data-action="num" data-val="9">9</button>
+        <button class="btn btn-op"     data-action="op" data-val="×">×</button>
+
+        <!-- Row 3 -->
+        <button class="btn btn-num"    data-action="num" data-val="4">4</button>
+        <button class="btn btn-num"    data-action="num" data-val="5">5</button>
+        <button class="btn btn-num"    data-action="num" data-val="6">6</button>
+        <button class="btn btn-op"     data-action="op" data-val="−">−</button>
+
+        <!-- Row 4 -->
+        <button class="btn btn-num"    data-action="num" data-val="1">1</button>
+        <button class="btn btn-num"    data-action="num" data-val="2">2</button>
+        <button class="btn btn-num"    data-action="num" data-val="3">3</button>
+        <button class="btn btn-op"     data-action="op" data-val="+">+</button>
+
+        <!-- Row 5 -->
+        <button class="btn btn-num btn-wide" data-action="num" data-val="0">0</button>
+        <button class="btn btn-num"    data-action="decimal">.</button>
+        <button class="btn btn-equals" data-action="equals">=</button>
+
+      </div>
+
+      <!-- HISTORY PANEL -->
+      <div class="hist-panel" id="histPanel">
+        <div class="hist-header">
+          <span>History</span>
+          <button class="hist-clear-btn" id="histClearBtn">Clear</button>
+        </div>
+        <div class="hist-list" id="histList">
+          <p class="hist-empty">No calculations yet</p>
+        </div>
+      </div>
+
+      <!-- HISTORY TOGGLE -->
+      <button class="hist-toggle" id="histToggle" title="Toggle history">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+          <path d="M3 3v5h5"/><path d="M12 7v5l4 2"/>
+        </svg>
+      </button>
+
+    </main>
+
+    <!-- KEYBOARD HINT -->
+    <div class="keyboard-hint">
+      <kbd>0–9</kbd> numbers &nbsp;·&nbsp;
+      <kbd>+ − * /</kbd> operators &nbsp;·&nbsp;
+      <kbd>Enter</kbd> equals &nbsp;·&nbsp;
+      <kbd>Esc</kbd> clear &nbsp;·&nbsp;
+      <kbd>Backspace</kbd> delete
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Built with <span class="ft-tag">HTML</span> <span class="ft-tag">CSS</span> <span class="ft-tag">JavaScript</span></p>
+      <p class="ft-copy">CodSoft Web Dev Internship &nbsp;·&nbsp; Ujjwal Kumar &nbsp;·&nbsp; 2026</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
