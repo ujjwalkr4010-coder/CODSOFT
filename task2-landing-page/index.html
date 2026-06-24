@@ -4,42 +4,35 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>FlowDesk — The Smarter Way to Manage Your Work</title>
-<meta name="description" content="FlowDesk is the all-in-one productivity platform trusted by 50,000+ teams worldwide."/>
 <link rel="stylesheet" href="style.css"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
 </head>
 <body>
 
-<!-- ▓▓ ANNOUNCEMENT BAR ▓▓ -->
-<div class="announce-bar" id="announceBar">
-  <p>🎉 <strong>FlowDesk 3.0 is here</strong> — AI-powered task automation. <a href="#pricing">Try it free →</a></p>
-  <button class="announce-close" id="announceClose" aria-label="Close">✕</button>
-</div>
-
-<!-- ▓▓ NAVBAR ▓▓ -->
+<!-- FIXED NAV — always on top, transparent until scroll -->
 <header class="nav" id="nav">
-  <div class="nav-in">
-    <a href="#home" class="nav-logo">
-      <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <rect width="28" height="28" rx="8" fill="#6366f1"/>
-        <rect x="7" y="7" width="6" height="6" rx="2" fill="white"/>
-        <rect x="15" y="7" width="6" height="6" rx="2" fill="white" opacity=".6"/>
-        <rect x="7" y="15" width="6" height="6" rx="2" fill="white" opacity=".6"/>
-        <rect x="15" y="15" width="6" height="6" rx="2" fill="white"/>
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+        <rect width="30" height="30" rx="9" fill="#6366f1"/>
+        <rect x="7" y="7" width="7" height="7" rx="2" fill="#fff"/>
+        <rect x="16" y="7" width="7" height="7" rx="2" fill="#fff" opacity=".55"/>
+        <rect x="7" y="16" width="7" height="7" rx="2" fill="#fff" opacity=".55"/>
+        <rect x="16" y="16" width="7" height="7" rx="2" fill="#fff"/>
       </svg>
       FlowDesk
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="#features" class="nl">Features</a>
-      <a href="#how"      class="nl">How it Works</a>
-      <a href="#pricing"  class="nl">Pricing</a>
-      <a href="#testimonials" class="nl">Reviews</a>
-      <a href="#faq"      class="nl">FAQ</a>
-      <div class="nl-divider"></div>
-      <a href="#" class="nl nl-login">Log in</a>
-      <a href="#pricing" class="nl nl-cta">Start Free Trial</a>
+      <a href="#features"      class="nl">Features</a>
+      <a href="#how"           class="nl">How it Works</a>
+      <a href="#pricing"       class="nl">Pricing</a>
+      <a href="#testimonials"  class="nl">Reviews</a>
+      <a href="#faq"           class="nl">FAQ</a>
+      <span class="nl-sep"></span>
+      <a href="#" class="nl">Log in</a>
+      <a href="#pricing" class="nl-cta">Start Free Trial</a>
     </nav>
     <button class="burger" id="burger" aria-label="menu">
       <span></span><span></span><span></span>
@@ -47,751 +40,617 @@
   </div>
 </header>
 
-<!-- ▓▓ HERO ▓▓ -->
+<!-- ═══════════════════════════════════════
+     HERO — full viewport, nav overlays it
+═══════════════════════════════════════ -->
 <section class="hero" id="home">
-  <div class="hero-orb orb-1"></div>
-  <div class="hero-orb orb-2"></div>
-  <div class="hero-orb orb-3"></div>
-  <div class="hero-grid"></div>
+  <div class="h-orb h-orb1"></div>
+  <div class="h-orb h-orb2"></div>
+  <div class="h-orb h-orb3"></div>
+  <div class="h-grid"></div>
 
   <div class="hero-wrap">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Rated #1 Productivity Tool 2026 &nbsp;·&nbsp; Product Hunt
+    <!-- Left -->
+    <div class="hero-left">
+      <div class="hero-pill">
+        <span class="pill-dot"></span>
+        Rated #1 Productivity Tool · Product Hunt 2026
       </div>
-      <h1 class="hero-h1">
-        The Smarter Way<br/>
-        to <span class="h1-grad">Manage Your Work</span>
+      <h1>
+        The Smarter Way<br/>to
+        <span class="grad-text">Manage Your Work</span>
       </h1>
-      <p class="hero-p">
-        FlowDesk brings tasks, docs, chat, and analytics into one beautiful workspace.
-        Stop switching apps. Start shipping faster.
+      <p class="hero-sub">
+        FlowDesk brings tasks, docs, chat, and analytics into one workspace.
+        Stop switching tabs. Start shipping faster.
       </p>
-      <div class="hero-actions">
-        <a href="#pricing" class="btn-primary btn-lg">
+      <div class="hero-btns">
+        <a href="#pricing" class="btn-solid btn-lg">
           Start for Free
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
-        <button class="btn-video" id="playDemo">
-          <span class="play-ring">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        <button class="btn-play" id="playDemo">
+          <span class="play-ico">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
           </span>
           Watch Demo (2 min)
         </button>
       </div>
       <div class="hero-trust">
-        <div class="trust-avatars">
-          <img src="https://i.pravatar.cc/32?img=1" alt="user"/>
-          <img src="https://i.pravatar.cc/32?img=2" alt="user"/>
-          <img src="https://i.pravatar.cc/32?img=3" alt="user"/>
-          <img src="https://i.pravatar.cc/32?img=4" alt="user"/>
-          <img src="https://i.pravatar.cc/32?img=5" alt="user"/>
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/32?img=1" alt=""/>
+          <img src="https://i.pravatar.cc/32?img=2" alt=""/>
+          <img src="https://i.pravatar.cc/32?img=3" alt=""/>
+          <img src="https://i.pravatar.cc/32?img=4" alt=""/>
+          <img src="https://i.pravatar.cc/32?img=5" alt=""/>
         </div>
-        <div class="trust-text">
-          <div class="trust-stars">★★★★★</div>
+        <div>
+          <div class="stars">★★★★★</div>
           <span>Loved by <strong>50,000+</strong> teams worldwide</span>
         </div>
       </div>
+      <div class="hero-stats">
+        <div class="hs"><b class="counter" data-target="50000">0</b><span class="hsp">+</span><small>Teams</small></div>
+        <div class="hs-div"></div>
+        <div class="hs"><b class="counter" data-target="98">0</b><span class="hsp">%</span><small>Satisfaction</small></div>
+        <div class="hs-div"></div>
+        <div class="hs"><b class="counter" data-target="3">0</b><span class="hsp">x</span><small>Faster delivery</small></div>
+      </div>
     </div>
 
-    <!-- Dashboard mockup -->
-    <div class="hero-visual">
-      <div class="dash-mock">
-        <div class="dm-sidebar">
-          <div class="dms-logo"></div>
-          <div class="dms-item dms-active"></div>
-          <div class="dms-item"></div>
-          <div class="dms-item"></div>
-          <div class="dms-item"></div>
-          <div class="dms-item"></div>
+    <!-- Right — dashboard UI mockup -->
+    <div class="hero-right">
+      <div class="dash">
+        <!-- sidebar -->
+        <div class="dash-sidebar">
+          <div class="ds-logo"></div>
+          <div class="ds-icon ds-active"></div>
+          <div class="ds-icon"></div>
+          <div class="ds-icon"></div>
+          <div class="ds-icon"></div>
+          <div class="ds-icon ds-bottom"></div>
         </div>
-        <div class="dm-main">
-          <div class="dm-topbar">
-            <div class="dmt-title"></div>
-            <div class="dmt-btn"></div>
+        <!-- main content -->
+        <div class="dash-body">
+          <div class="db-header">
+            <div class="dbh-title"></div>
+            <div class="dbh-btn"></div>
           </div>
-          <div class="dm-stats">
-            <div class="dms-card dms-c1">
-              <div class="dms-num">28</div>
-              <div class="dms-lbl">Tasks Done</div>
-              <div class="dms-bar"><div class="dms-fill" style="width:70%"></div></div>
+          <!-- stat cards -->
+          <div class="db-stats">
+            <div class="db-stat">
+              <div class="dbs-val" style="color:#a5b4fc">28</div>
+              <div class="dbs-lbl">Tasks Done</div>
+              <div class="dbs-bar"><div class="dbs-fill" style="width:70%;background:#6366f1"></div></div>
             </div>
-            <div class="dms-card dms-c2">
-              <div class="dms-num">94%</div>
-              <div class="dms-lbl">On Track</div>
-              <div class="dms-bar"><div class="dms-fill" style="width:94%"></div></div>
+            <div class="db-stat">
+              <div class="dbs-val" style="color:#6ee7b7">94%</div>
+              <div class="dbs-lbl">On Track</div>
+              <div class="dbs-bar"><div class="dbs-fill" style="width:94%;background:#10b981"></div></div>
             </div>
-            <div class="dms-card dms-c3">
-              <div class="dms-num">12</div>
-              <div class="dms-lbl">Active</div>
-              <div class="dms-bar"><div class="dms-fill" style="width:48%"></div></div>
+            <div class="db-stat">
+              <div class="dbs-val" style="color:#fde68a">12</div>
+              <div class="dbs-lbl">Active</div>
+              <div class="dbs-bar"><div class="dbs-fill" style="width:48%;background:#f59e0b"></div></div>
             </div>
           </div>
-          <div class="dm-tasks">
-            <div class="dmt-row dmt-done"><span class="dmt-check done"></span><div class="dmt-line"></div><span class="dmt-tag green">Done</span></div>
-            <div class="dmt-row dmt-inprog"><span class="dmt-check prog"></span><div class="dmt-line"></div><span class="dmt-tag blue">In Progress</span></div>
-            <div class="dmt-row"><span class="dmt-check"></span><div class="dmt-line short"></div><span class="dmt-tag gray">Todo</span></div>
-            <div class="dmt-row"><span class="dmt-check"></span><div class="dmt-line"></div><span class="dmt-tag gray">Todo</span></div>
+          <!-- task list -->
+          <div class="db-tasks">
+            <div class="dbt-row">
+              <span class="dbt-check done"></span>
+              <div class="dbt-line" style="width:72%"></div>
+              <span class="tag tag-green">Done</span>
+            </div>
+            <div class="dbt-row">
+              <span class="dbt-check prog"></span>
+              <div class="dbt-line" style="width:60%"></div>
+              <span class="tag tag-blue">In Progress</span>
+            </div>
+            <div class="dbt-row">
+              <span class="dbt-check"></span>
+              <div class="dbt-line" style="width:45%"></div>
+              <span class="tag tag-gray">Todo</span>
+            </div>
+            <div class="dbt-row">
+              <span class="dbt-check"></span>
+              <div class="dbt-line" style="width:65%"></div>
+              <span class="tag tag-gray">Todo</span>
+            </div>
           </div>
-        </div>
-      </div>
-      <!-- floating notification -->
-      <div class="dash-notif">
-        <span>✅</span>
-        <div>
-          <strong>Sprint completed!</strong>
-          <small>All 12 tasks shipped on time</small>
+          <!-- clean status strip inside the card — no overlap -->
+          <div class="dash-status-strip">
+            <div class="dss-item">
+              <span class="dss-dot dss-green"></span>
+              <span><strong>Sprint done</strong> · 12/12 tasks</span>
+              <span class="dss-badge dss-badge-green">On time</span>
+            </div>
+            <div class="dss-item">
+              <span class="dss-dot dss-blue"></span>
+              <span><strong>Velocity</strong> · ↑ 32% this week</span>
+              <span class="dss-badge dss-badge-blue">+32%</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ▓▓ LOGOS ▓▓ -->
-<section class="logos-sec">
-  <div class="wrap">
-    <p class="logos-label">Trusted by teams at</p>
-    <div class="logos-row">
-      <div class="logo-item">Stripe</div>
-      <div class="logo-item">Notion</div>
-      <div class="logo-item">Vercel</div>
-      <div class="logo-item">Linear</div>
-      <div class="logo-item">Figma</div>
-      <div class="logo-item">GitHub</div>
+<!-- ═══════════════════════════════════════
+     LOGOS — infinite marquee
+═══════════════════════════════════════ -->
+<div class="logos-band">
+  <p class="logos-label">Trusted by teams at</p>
+  <div class="marquee-wrap">
+    <div class="marquee-row">
+      <div class="m-logo"><span style="--c:#635bff">●</span> Stripe</div>
+      <div class="m-logo"><span style="--c:#333">●</span> Notion</div>
+      <div class="m-logo"><span style="--c:#000">●</span> Vercel</div>
+      <div class="m-logo"><span style="--c:#5e6ad2">●</span> Linear</div>
+      <div class="m-logo"><span style="--c:#f24e1e">●</span> Figma</div>
+      <div class="m-logo"><span style="--c:#333">●</span> GitHub</div>
+      <div class="m-logo"><span style="--c:#4285f4">●</span> Google</div>
+      <div class="m-logo"><span style="--c:#e01e5a">●</span> Slack</div>
+      <!-- duplicate for seamless loop -->
+      <div class="m-logo"><span style="--c:#635bff">●</span> Stripe</div>
+      <div class="m-logo"><span style="--c:#333">●</span> Notion</div>
+      <div class="m-logo"><span style="--c:#000">●</span> Vercel</div>
+      <div class="m-logo"><span style="--c:#5e6ad2">●</span> Linear</div>
+      <div class="m-logo"><span style="--c:#f24e1e">●</span> Figma</div>
+      <div class="m-logo"><span style="--c:#333">●</span> GitHub</div>
+      <div class="m-logo"><span style="--c:#4285f4">●</span> Google</div>
+      <div class="m-logo"><span style="--c:#e01e5a">●</span> Slack</div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- ▓▓ STATS ▓▓ -->
-<section class="stats-sec">
-  <div class="wrap">
-    <div class="stats-grid">
-      <div class="stat-item rv">
-        <strong class="stat-n counter" data-target="50000">0</strong><span class="stat-suffix">+</span>
-        <span class="stat-l">Teams using FlowDesk</span>
-      </div>
-      <div class="stat-item rv">
-        <strong class="stat-n counter" data-target="98">0</strong><span class="stat-suffix">%</span>
-        <span class="stat-l">Customer satisfaction</span>
-      </div>
-      <div class="stat-item rv">
-        <strong class="stat-n counter" data-target="3">0</strong><span class="stat-suffix">x</span>
-        <span class="stat-l">Faster task delivery</span>
-      </div>
-      <div class="stat-item rv">
-        <strong class="stat-n counter" data-target="12">0</strong><span class="stat-suffix">M+</span>
-        <span class="stat-l">Tasks completed this month</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ▓▓ FEATURES ▓▓ -->
-<section class="section" id="features">
+<!-- ═══════════════════════════════════════
+     FEATURES
+═══════════════════════════════════════ -->
+<section class="sec" id="features">
   <div class="wrap">
     <div class="sec-hd">
       <span class="chip">Features</span>
-      <h2 class="sec-h2 rv">Everything your team needs,<br/>nothing you don't</h2>
-      <p class="sec-sub rv">FlowDesk replaces 5+ tools with one unified workspace — built for speed, built for teams.</p>
+      <h2 class="rv">Everything your team needs,<br/>nothing you don't</h2>
+      <p class="rv">FlowDesk replaces 5+ tools with one unified workspace — built for speed, built for teams.</p>
     </div>
-
-    <div class="features-layout">
-      <!-- big feature left -->
-      <div class="feat-big rv">
-        <div class="fb-visual">
-          <div class="kanban-board">
-            <div class="kb-col">
-              <div class="kb-head kb-todo">Todo</div>
-              <div class="kb-card"><div class="kc-bar w70"></div><div class="kc-bar w50"></div><span class="kc-tag gray">Design</span></div>
-              <div class="kb-card"><div class="kc-bar w60"></div><div class="kc-bar w40"></div><span class="kc-tag gray">Backend</span></div>
-            </div>
-            <div class="kb-col">
-              <div class="kb-head kb-prog">In Progress</div>
-              <div class="kb-card kb-active"><div class="kc-bar w80"></div><div class="kc-bar w55"></div><span class="kc-tag blue">Frontend</span></div>
-              <div class="kb-card"><div class="kc-bar w65"></div><div class="kc-bar w45"></div><span class="kc-tag blue">API</span></div>
-            </div>
-            <div class="kb-col">
-              <div class="kb-head kb-done">Done</div>
-              <div class="kb-card"><div class="kc-bar w75"></div><div class="kc-bar w50"></div><span class="kc-tag green">Shipped ✓</span></div>
-            </div>
-          </div>
+    <div class="feat-grid">
+      <div class="feat-card rv" style="--fc:#6366f1">
+        <div class="fc-ico" style="--bg:rgba(99,102,241,.1)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
         </div>
-        <div class="fb-text">
-          <span class="feat-num">01</span>
-          <h3>Visual Task Boards</h3>
-          <p>Drag-and-drop Kanban boards that keep everyone aligned. See exactly what's in progress, what's blocked, and what's shipped — in real time.</p>
-          <ul class="feat-list">
-            <li>✓ Custom columns & workflows</li>
-            <li>✓ Priority labels & due dates</li>
-            <li>✓ Auto-archive completed tasks</li>
-          </ul>
-        </div>
+        <h3>Visual Task Boards</h3>
+        <p>Drag-and-drop Kanban boards that keep everyone aligned. See what's in progress, blocked, or shipped — in real time.</p>
+        <ul><li>✓ Custom columns &amp; workflows</li><li>✓ Priority labels &amp; due dates</li><li>✓ Auto-archive completed tasks</li></ul>
       </div>
-
-      <!-- small feature cards grid -->
-      <div class="feat-small-grid">
-        <div class="feat-sm rv">
-          <div class="fsm-icon" style="--ic:#6366f1;--icb:rgba(99,102,241,.1)">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <h4>Team Chat</h4>
-          <p>Real-time messaging, threads, and file sharing — all inside your workspace.</p>
+      <div class="feat-card rv" style="--fc:#0ea5e9">
+        <div class="fc-ico" style="--bg:rgba(14,165,233,.1)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
         </div>
-        <div class="feat-sm rv">
-          <div class="fsm-icon" style="--ic:#06b6d4;--icb:rgba(6,182,212,.1)">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="15" x2="11" y2="15"/></svg>
-          </div>
-          <h4>Docs & Wikis</h4>
-          <p>Write, edit and share documents together. Link tasks directly to docs.</p>
+        <h3>Team Chat</h3>
+        <p>Real-time messaging, threads, and file sharing — all inside your workspace. No more Slack tab-switching.</p>
+        <ul><li>✓ Threaded conversations</li><li>✓ File &amp; link previews</li><li>✓ Task-linked discussions</li></ul>
+      </div>
+      <div class="feat-card rv" style="--fc:#10b981">
+        <div class="fc-ico" style="--bg:rgba(16,185,129,.1)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
         </div>
-        <div class="feat-sm rv">
-          <div class="fsm-icon" style="--ic:#10b981;--icb:rgba(16,185,129,.1)">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          </div>
-          <h4>Analytics</h4>
-          <p>Live dashboards showing sprint velocity, burndown charts, and team output.</p>
+        <h3>Analytics</h3>
+        <p>Live dashboards showing sprint velocity, burndown charts, and team output — so you can spot bottlenecks early.</p>
+        <ul><li>✓ Sprint velocity tracking</li><li>✓ Burndown &amp; burnup charts</li><li>✓ Team output reports</li></ul>
+      </div>
+      <div class="feat-card rv" style="--fc:#f59e0b">
+        <div class="fc-ico" style="--bg:rgba(245,158,11,.1)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
         </div>
-        <div class="feat-sm rv">
-          <div class="fsm-icon" style="--ic:#f59e0b;--icb:rgba(245,158,11,.1)">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M16.24 7.76a6 6 0 0 1 0 8.49M4.93 4.93a10 10 0 0 0 0 14.14M7.76 7.76a6 6 0 0 0 0 8.49"/></svg>
-          </div>
-          <h4>Integrations</h4>
-          <p>Connect GitHub, Slack, Jira, Figma and 100+ apps with one click.</p>
-        </div>
+        <h3>100+ Integrations</h3>
+        <p>Connect GitHub, Slack, Jira, Figma and 100+ apps with one click. Your workflow, your tools — unified.</p>
+        <ul><li>✓ GitHub &amp; Jira sync</li><li>✓ Figma embed</li><li>✓ Zapier &amp; webhooks</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ▓▓ HOW IT WORKS ▓▓ -->
-<section class="section section-alt" id="how">
+<!-- ═══════════════════════════════════════
+     HOW IT WORKS
+═══════════════════════════════════════ -->
+<section class="sec sec-alt" id="how">
   <div class="wrap">
     <div class="sec-hd">
       <span class="chip">How it Works</span>
-      <h2 class="sec-h2 rv">Up and running in 3 minutes</h2>
+      <h2 class="rv">Up and running in 3 minutes</h2>
     </div>
-    <div class="steps-grid">
-      <div class="step-card rv">
-        <div class="step-num">01</div>
-        <div class="step-icon">🏗️</div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="step-n">01</div>
+        <div class="step-ico">🏗️</div>
         <h3>Create your workspace</h3>
-        <p>Sign up free and create a workspace for your team. No credit card required. Takes 30 seconds.</p>
-        <div class="step-connector"></div>
+        <p>Sign up free, no credit card needed. Create a workspace for your team in 30 seconds.</p>
       </div>
-      <div class="step-card rv">
-        <div class="step-num">02</div>
-        <div class="step-icon">👥</div>
+      <div class="step-arrow">→</div>
+      <div class="step rv">
+        <div class="step-n">02</div>
+        <div class="step-ico">👥</div>
         <h3>Invite your team</h3>
-        <p>Add teammates with one click. Set roles, permissions, and customise their access in seconds.</p>
-        <div class="step-connector"></div>
+        <p>Add teammates with one click. Set roles, permissions, and access levels in seconds.</p>
       </div>
-      <div class="step-card rv">
-        <div class="step-num">03</div>
-        <div class="step-icon">🚀</div>
+      <div class="step-arrow">→</div>
+      <div class="step rv">
+        <div class="step-n">03</div>
+        <div class="step-ico">🚀</div>
         <h3>Start shipping faster</h3>
-        <p>Create tasks, assign owners, set deadlines, and track progress on a beautiful live board.</p>
+        <p>Create tasks, assign owners, set deadlines, and track progress on a live board.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ▓▓ PRICING ▓▓ -->
-<section class="section" id="pricing">
+<!-- ═══════════════════════════════════════
+     PRICING
+═══════════════════════════════════════ -->
+<section class="sec" id="pricing">
   <div class="wrap">
     <div class="sec-hd">
       <span class="chip">Pricing</span>
-      <h2 class="sec-h2 rv">Simple, transparent pricing</h2>
-      <p class="sec-sub rv">Start free, upgrade when you're ready. No hidden fees, no surprises.</p>
+      <h2 class="rv">Simple, transparent pricing</h2>
+      <p class="rv">Start free, upgrade when ready. No hidden fees.</p>
     </div>
-
-    <!-- billing toggle -->
-    <div class="billing-toggle rv">
-      <span id="lblMonthly" class="tgl-label tgl-active">Monthly</span>
-      <button class="tgl-btn" id="billingToggle" role="switch" aria-checked="false">
-        <span class="tgl-thumb"></span>
-      </button>
-      <span id="lblAnnual" class="tgl-label">Annual <span class="save-badge">Save 25%</span></span>
+    <div class="billing-row rv">
+      <span id="lbMonthly" class="bl active">Monthly</span>
+      <button class="tgl" id="tgl" role="switch" aria-checked="false"><span class="tgl-thumb"></span></button>
+      <span id="lbAnnual" class="bl">Annual <em class="save-tag">Save 25%</em></span>
     </div>
-
-    <div class="pricing-grid">
-
+    <div class="price-grid">
       <div class="price-card rv">
-        <div class="pc-top">
-          <h3>Starter</h3>
-          <p>For individuals &amp; freelancers</p>
-        </div>
+        <h3>Starter</h3>
+        <p class="pc-desc">For individuals &amp; freelancers</p>
         <div class="pc-price">
-          <span class="pc-currency">$</span>
-          <span class="pc-amount" data-monthly="0" data-annual="0">0</span>
-          <span class="pc-period">/month</span>
+          <span class="pc-cur">$</span>
+          <span class="pc-amt" data-m="0" data-a="0">0</span>
+          <span class="pc-per">/mo</span>
         </div>
-        <ul class="pc-features">
-          <li><span class="pf-check">✓</span> Up to 3 projects</li>
-          <li><span class="pf-check">✓</span> 5 team members</li>
-          <li><span class="pf-check">✓</span> 1 GB storage</li>
-          <li><span class="pf-check">✓</span> Basic analytics</li>
-          <li class="pf-no"><span class="pf-x">✗</span> AI features</li>
-          <li class="pf-no"><span class="pf-x">✗</span> Priority support</li>
+        <ul class="pc-list">
+          <li class="yes">3 projects</li>
+          <li class="yes">5 members</li>
+          <li class="yes">1 GB storage</li>
+          <li class="yes">Basic analytics</li>
+          <li class="no">AI features</li>
+          <li class="no">Priority support</li>
         </ul>
-        <a href="#" class="btn-outline-card">Get Started Free</a>
+        <a href="#" class="btn-outline-price">Get Started Free</a>
       </div>
-
-      <div class="price-card pc-featured rv">
-        <div class="pc-badge">Most Popular</div>
-        <div class="pc-top">
-          <h3>Pro</h3>
-          <p>For growing teams</p>
-        </div>
+      <div class="price-card pc-pop rv">
+        <div class="pc-pop-badge">Most Popular</div>
+        <h3>Pro</h3>
+        <p class="pc-desc">For growing teams</p>
         <div class="pc-price">
-          <span class="pc-currency">$</span>
-          <span class="pc-amount" data-monthly="19" data-annual="14">19</span>
-          <span class="pc-period">/month per user</span>
+          <span class="pc-cur">$</span>
+          <span class="pc-amt" data-m="19" data-a="14">19</span>
+          <span class="pc-per">/mo per user</span>
         </div>
-        <ul class="pc-features">
-          <li><span class="pf-check">✓</span> Unlimited projects</li>
-          <li><span class="pf-check">✓</span> Unlimited members</li>
-          <li><span class="pf-check">✓</span> 100 GB storage</li>
-          <li><span class="pf-check">✓</span> Advanced analytics</li>
-          <li><span class="pf-check">✓</span> AI task automation</li>
-          <li><span class="pf-check">✓</span> Priority support</li>
+        <ul class="pc-list">
+          <li class="yes">Unlimited projects</li>
+          <li class="yes">Unlimited members</li>
+          <li class="yes">100 GB storage</li>
+          <li class="yes">Advanced analytics</li>
+          <li class="yes">AI task automation</li>
+          <li class="yes">Priority support</li>
         </ul>
-        <a href="#" class="btn-primary">Start 14-Day Trial</a>
+        <a href="#" class="btn-solid">Start 14-Day Trial</a>
       </div>
-
       <div class="price-card rv">
-        <div class="pc-top">
-          <h3>Enterprise</h3>
-          <p>For large organisations</p>
-        </div>
+        <h3>Enterprise</h3>
+        <p class="pc-desc">For large organisations</p>
         <div class="pc-price">
-          <span class="pc-currency"></span>
-          <span class="pc-amount" style="font-size:2rem" data-monthly="Custom" data-annual="Custom">Custom</span>
+          <span class="pc-amt" style="font-size:2rem" data-m="Custom" data-a="Custom">Custom</span>
         </div>
-        <ul class="pc-features">
-          <li><span class="pf-check">✓</span> Everything in Pro</li>
-          <li><span class="pf-check">✓</span> SSO / SAML</li>
-          <li><span class="pf-check">✓</span> Custom SLA</li>
-          <li><span class="pf-check">✓</span> Dedicated manager</li>
-          <li><span class="pf-check">✓</span> On-premise option</li>
-          <li><span class="pf-check">✓</span> 24/7 phone support</li>
+        <ul class="pc-list">
+          <li class="yes">Everything in Pro</li>
+          <li class="yes">SSO / SAML</li>
+          <li class="yes">Custom SLA</li>
+          <li class="yes">Dedicated manager</li>
+          <li class="yes">On-premise option</li>
+          <li class="yes">24/7 phone support</li>
         </ul>
-        <a href="#contact" class="btn-outline-card">Talk to Sales</a>
+        <a href="#contact" class="btn-outline-price">Talk to Sales</a>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ▓▓ TESTIMONIALS ▓▓ -->
-<section class="section section-alt" id="testimonials">
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+═══════════════════════════════════════ -->
+<section class="sec sec-alt" id="testimonials">
   <div class="wrap">
     <div class="sec-hd">
       <span class="chip">Reviews</span>
-      <h2 class="sec-h2 rv">Loved by teams everywhere</h2>
+      <h2 class="rv">Loved by teams everywhere</h2>
     </div>
-
-    <div class="testimonials-wrap">
-      <div class="tslider" id="tSlider">
-
-        <div class="tcard">
-          <div class="tcard-stars">★★★★★</div>
-          <p>"FlowDesk completely replaced Trello, Notion, and Slack for us. We ship 40% faster now and our team is finally on the same page. It's the best tool we've adopted in 3 years."</p>
-          <div class="tcard-author">
+    <div class="tsl-wrap">
+      <div class="tsl-track" id="tslTrack">
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"FlowDesk completely replaced Trello, Notion, and Slack for us. We ship 40% faster now and our team is finally on the same page."</p>
+          <div class="t-author">
             <img src="https://i.pravatar.cc/48?img=11" alt="Sarah Chen"/>
-            <div>
-              <strong>Sarah Chen</strong>
-              <span>VP Engineering, Stripe</span>
-            </div>
+            <div><strong>Sarah Chen</strong><span>VP Engineering, Stripe</span></div>
           </div>
         </div>
-
-        <div class="tcard">
-          <div class="tcard-stars">★★★★★</div>
-          <p>"The onboarding was instant and the UI is absolutely stunning. Our remote team of 30 people was fully set up in under a day. The AI task suggestions alone save us hours every week."</p>
-          <div class="tcard-author">
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"The onboarding was instant and the UI is stunning. Our remote team of 30 was fully set up in under a day. AI suggestions save us hours every week."</p>
+          <div class="t-author">
             <img src="https://i.pravatar.cc/48?img=22" alt="Marcus Reid"/>
-            <div>
-              <strong>Marcus Reid</strong>
-              <span>CTO, Vercel</span>
-            </div>
+            <div><strong>Marcus Reid</strong><span>CTO, Vercel</span></div>
           </div>
         </div>
-
-        <div class="tcard">
-          <div class="tcard-stars">★★★★★</div>
-          <p>"I've tried every project management tool out there. FlowDesk is the first one my team actually kept using after the first week. The analytics dashboard is a game changer."</p>
-          <div class="tcard-author">
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"I've tried every project management tool out there. FlowDesk is the first one my team actually kept using after the first week."</p>
+          <div class="t-author">
             <img src="https://i.pravatar.cc/48?img=33" alt="Priya Nair"/>
-            <div>
-              <strong>Priya Nair</strong>
-              <span>Product Lead, Linear</span>
-            </div>
+            <div><strong>Priya Nair</strong><span>Product Lead, Linear</span></div>
           </div>
         </div>
-
-        <div class="tcard">
-          <div class="tcard-stars">★★★★★</div>
-          <p>"Switched from Jira 6 months ago and never looked back. The kanban boards are the cleanest I've seen. Customer support responds in under 2 hours. Absolutely worth every penny."</p>
-          <div class="tcard-author">
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"Switched from Jira 6 months ago and never looked back. The kanban boards are the cleanest I've seen. Support responds in under 2 hours."</p>
+          <div class="t-author">
             <img src="https://i.pravatar.cc/48?img=44" alt="David Park"/>
-            <div>
-              <strong>David Park</strong>
-              <span>Engineering Manager, Figma</span>
-            </div>
+            <div><strong>David Park</strong><span>Engineering Manager, Figma</span></div>
           </div>
         </div>
-
       </div>
-
-      <div class="tslider-controls">
-        <button class="tsl-btn" id="tPrev" aria-label="Previous">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
+      <div class="tsl-controls">
+        <button class="tsl-btn" id="tPrev">←</button>
         <div class="tsl-dots" id="tDots">
-          <button class="tdot tdot-active" data-i="0"></button>
+          <button class="tdot on" data-i="0"></button>
           <button class="tdot" data-i="1"></button>
           <button class="tdot" data-i="2"></button>
           <button class="tdot" data-i="3"></button>
         </div>
-        <button class="tsl-btn" id="tNext" aria-label="Next">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
+        <button class="tsl-btn" id="tNext">→</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ▓▓ FAQ ▓▓ -->
-<section class="section" id="faq">
+<!-- ═══════════════════════════════════════
+     FAQ
+═══════════════════════════════════════ -->
+<section class="sec" id="faq">
   <div class="wrap">
     <div class="sec-hd">
       <span class="chip">FAQ</span>
-      <h2 class="sec-h2 rv">Common questions</h2>
+      <h2 class="rv">Common questions</h2>
     </div>
     <div class="faq-list rv">
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Is there a free plan?
-          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="faq-a">
-          <p>Yes! Our Starter plan is completely free forever, with no credit card required. You get up to 3 projects, 5 team members, and 1 GB of storage. Upgrade anytime to unlock unlimited everything.</p>
-        </div>
+        <button class="faq-q">Is there a free plan? <span class="faq-ico">+</span></button>
+        <div class="faq-a"><p>Yes! Our Starter plan is completely free forever, no credit card required. You get 3 projects, 5 team members, and 1 GB storage. Upgrade anytime for unlimited everything.</p></div>
       </div>
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Can I cancel my subscription anytime?
-          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="faq-a">
-          <p>Absolutely. You can cancel at any time from your account settings with no questions asked. If you cancel a paid plan, you'll continue to have access until the end of your billing period.</p>
-        </div>
+        <button class="faq-q">Can I cancel anytime? <span class="faq-ico">+</span></button>
+        <div class="faq-a"><p>Absolutely. Cancel from your account settings at any time with no questions asked. If you cancel a paid plan, you keep access until the billing period ends.</p></div>
       </div>
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          How does the 14-day free trial work?
-          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="faq-a">
-          <p>Start your Pro trial with no credit card needed. You get full access to all Pro features for 14 days. After the trial, choose a plan or automatically revert to the free Starter tier — your data is never deleted.</p>
-        </div>
+        <button class="faq-q">How does the 14-day trial work? <span class="faq-ico">+</span></button>
+        <div class="faq-a"><p>Start your Pro trial with no credit card. Full access to all Pro features for 14 days. After the trial, choose a plan or revert to free — your data is never deleted.</p></div>
       </div>
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Does FlowDesk integrate with our existing tools?
-          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="faq-a">
-          <p>Yes. FlowDesk integrates with 100+ tools including GitHub, Slack, Jira, Figma, Google Drive, Notion, Zapier, and more. All integrations are available on the Pro plan. Enterprise customers get custom integration support.</p>
-        </div>
+        <button class="faq-q">Does FlowDesk integrate with our tools? <span class="faq-ico">+</span></button>
+        <div class="faq-a"><p>Yes. FlowDesk integrates with 100+ tools including GitHub, Slack, Jira, Figma, Google Drive, Notion, Zapier, and more. All integrations available on Pro and above.</p></div>
       </div>
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Is my data secure?
-          <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="faq-a">
-          <p>Security is our top priority. FlowDesk is SOC 2 Type II certified, GDPR compliant, and uses AES-256 encryption at rest and TLS 1.3 in transit. All data is backed up daily and stored in ISO 27001 certified data centres.</p>
-        </div>
+        <button class="faq-q">Is my data secure? <span class="faq-ico">+</span></button>
+        <div class="faq-a"><p>Security is our top priority. We are SOC 2 Type II certified, GDPR compliant, and use AES-256 encryption at rest and TLS 1.3 in transit. Daily backups, ISO 27001 data centres.</p></div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ▓▓ CONTACT / CTA ▓▓ -->
-<section class="cta-section" id="contact">
+<!-- ═══════════════════════════════════════
+     CTA / CONTACT
+═══════════════════════════════════════ -->
+<section class="cta-sec" id="contact">
   <div class="wrap">
-    <div class="cta-card rv">
+    <div class="cta-box rv">
       <div class="cta-left">
         <h2>Ready to get started?</h2>
-        <p>Join 50,000+ teams who have already made the switch. Set up your workspace in under 3 minutes.</p>
-        <div class="cta-form" id="ctaForm">
-          <div class="cta-input-wrap">
-            <input type="email" id="ctaEmail" placeholder="Enter your work email" autocomplete="email"/>
-            <button type="button" class="btn-primary" id="ctaSubmit">
-              Get Started Free
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-          <p class="cta-note" id="ctaMsg">No credit card required · Free forever plan available</p>
+        <p>Join 50,000+ teams. Set up your workspace in under 3 minutes, free forever.</p>
+        <div class="cta-form">
+          <input type="email" id="ctaEmail" placeholder="Enter your work email" autocomplete="email"/>
+          <button id="ctaBtn" class="btn-solid">Get Started Free →</button>
         </div>
+        <p class="cta-note" id="ctaMsg">No credit card required · Free forever plan available</p>
       </div>
       <div class="cta-right">
-        <div class="cta-features">
-          <div class="ctaf"><span>✓</span> 14-day Pro trial, no card needed</div>
-          <div class="ctaf"><span>✓</span> Migrate from Jira/Trello in 1 click</div>
-          <div class="ctaf"><span>✓</span> 24/7 onboarding support</div>
-          <div class="ctaf"><span>✓</span> Cancel anytime, keep your data</div>
+        <div class="cta-checks">
+          <p><span>✓</span> 14-day Pro trial, no card needed</p>
+          <p><span>✓</span> Migrate from Jira/Trello in 1 click</p>
+          <p><span>✓</span> 24/7 onboarding support</p>
+          <p><span>✓</span> Cancel anytime, keep your data</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ▓▓ FOOTER ▓▓ -->
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
 <footer class="footer">
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#home" class="footer-logo">
-          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
-            <rect width="28" height="28" rx="8" fill="#6366f1"/>
-            <rect x="7" y="7" width="6" height="6" rx="2" fill="white"/>
-            <rect x="15" y="7" width="6" height="6" rx="2" fill="white" opacity=".6"/>
-            <rect x="7" y="15" width="6" height="6" rx="2" fill="white" opacity=".6"/>
-            <rect x="15" y="15" width="6" height="6" rx="2" fill="white"/>
-          </svg>
+        <a href="#home" class="brand" style="color:#fff">
+          <svg width="26" height="26" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="9" fill="#6366f1"/><rect x="7" y="7" width="7" height="7" rx="2" fill="#fff"/><rect x="16" y="7" width="7" height="7" rx="2" fill="#fff" opacity=".55"/><rect x="7" y="16" width="7" height="7" rx="2" fill="#fff" opacity=".55"/><rect x="16" y="16" width="7" height="7" rx="2" fill="#fff"/></svg>
           FlowDesk
         </a>
-        <p>The smarter way to manage your work. Built for teams that ship.</p>
-        <div class="footer-socials">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="GitHub">⌥</a>
-        </div>
+        <p>The smarter way to manage work.<br/>Built for teams that ship.</p>
       </div>
-      <div class="footer-links-grid">
-        <div class="footer-col">
-          <h5>Product</h5>
-          <a href="#features">Features</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#how">How it Works</a>
-          <a href="#">Changelog</a>
-        </div>
-        <div class="footer-col">
-          <h5>Company</h5>
-          <a href="#">About</a>
-          <a href="#">Blog</a>
-          <a href="#">Careers</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-col">
-          <h5>Resources</h5>
-          <a href="#">Docs</a>
-          <a href="#">API</a>
-          <a href="#">Status</a>
-          <a href="#">Community</a>
-        </div>
-        <div class="footer-col">
-          <h5>Legal</h5>
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">Security</a>
-          <a href="#">Cookies</a>
-        </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>Product</h5><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#how">How it Works</a><a href="#">Changelog</a></div>
+        <div class="footer-col"><h5>Company</h5><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a><a href="#contact">Contact</a></div>
+        <div class="footer-col"><h5>Resources</h5><a href="#">Docs</a><a href="#">API</a><a href="#">Status</a><a href="#">Community</a></div>
+        <div class="footer-col"><h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">Cookies</a></div>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bot">
       <p>© 2026 FlowDesk, Inc. All rights reserved.</p>
-      <p>Built with HTML &amp; CSS — CodSoft Task 2</p>
+      <p>CodSoft Internship · Task 2 · Built with HTML &amp; CSS</p>
     </div>
   </div>
 </footer>
 
-<!-- ▓▓ VIDEO MODAL ▓▓ -->
-<div class="modal-overlay" id="videoModal">
+<!-- VIDEO MODAL -->
+<div class="modal" id="modal">
   <div class="modal-box">
-    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <button class="modal-close" id="modalClose">✕</button>
     <div class="modal-video">
-      <div class="video-placeholder">
-        <div class="vp-play">▶</div>
-        <p>Product Demo Video</p>
-        <small>2 minutes · Full walkthrough</small>
+      <div class="vph">
+        <div class="vph-play">▶</div>
+        <p>Product Demo · 2 min</p>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ▓▓ BACK TO TOP ▓▓ -->
-<button class="back-top" id="backTop" aria-label="Back to top">
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
-</button>
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" aria-label="Back to top">↑</button>
 
 <script>
-// ── Announcement bar
-document.getElementById('announceClose').addEventListener('click', () => {
-  document.getElementById('announceBar').style.display = 'none';
-  document.getElementById('nav').style.top = '0';
-});
-
-// ── Navbar solid on scroll
+/* ── nav transparent → solid on scroll ── */
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 60);
-  document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
-}, { passive: true });
+function syncNav() {
+  nav.classList.toggle('scrolled', window.scrollY > 80);
+  document.getElementById('btt').classList.toggle('show', window.scrollY > 400);
+}
+window.addEventListener('scroll', syncNav, { passive: true });
+syncNav();
 
-// ── Burger menu
+/* ── burger ── */
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
 burger.addEventListener('click', () => {
   navLinks.classList.toggle('open');
   burger.classList.toggle('open');
 });
-document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', () => {
+document.querySelectorAll('.nl, .nl-cta').forEach(a => a.addEventListener('click', () => {
   navLinks.classList.remove('open'); burger.classList.remove('open');
 }));
 
-// ── Active nav link
-const sections = document.querySelectorAll('section[id]');
+/* ── active nav link ── */
+const secs = document.querySelectorAll('section[id]');
 window.addEventListener('scroll', () => {
   let cur = '';
-  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 110) cur = s.id; });
+  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
   document.querySelectorAll('.nl').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
 }, { passive: true });
 
-// ── Counter animation
-function animateCounter(el) {
-  const target = parseInt(el.dataset.target);
-  const duration = 1800;
-  const step = target / (duration / 16);
-  let current = 0;
-  const timer = setInterval(() => {
-    current = Math.min(current + step, target);
-    el.textContent = Math.floor(current).toLocaleString();
-    if (current >= target) clearInterval(timer);
-  }, 16);
-}
-const counterObs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
-}, { threshold: 0.5 });
-document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
-
-// ── Scroll reveal
-const revObs = new IntersectionObserver(entries => {
+/* ── scroll reveal ── */
+const ro = new IntersectionObserver(entries => {
   entries.forEach((e, i) => {
-    if (e.isIntersecting) {
-      setTimeout(() => e.target.classList.add('in'), i * 70);
-      revObs.unobserve(e.target);
-    }
+    if (e.isIntersecting) { setTimeout(() => e.target.classList.add('in'), i * 70); ro.unobserve(e.target); }
   });
 }, { threshold: 0.08 });
-document.querySelectorAll('.rv').forEach(el => revObs.observe(el));
+document.querySelectorAll('.rv').forEach(el => ro.observe(el));
 
-// ── Billing toggle
-const toggle = document.getElementById('billingToggle');
-let isAnnual = false;
-toggle.addEventListener('click', () => {
-  isAnnual = !isAnnual;
-  toggle.setAttribute('aria-checked', isAnnual);
-  toggle.classList.toggle('on', isAnnual);
-  document.getElementById('lblMonthly').classList.toggle('tgl-active', !isAnnual);
-  document.getElementById('lblAnnual').classList.toggle('tgl-active', isAnnual);
-  document.querySelectorAll('.pc-amount').forEach(el => {
-    const val = isAnnual ? el.dataset.annual : el.dataset.monthly;
-    if (!isNaN(val)) {
-      el.textContent = val == 0 ? '0' : val;
-    }
+/* ── counter animation ── */
+function runCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const dur = 1600; const step = target / (dur / 16);
+  let v = 0;
+  const t = setInterval(() => {
+    v = Math.min(v + step, target);
+    el.textContent = Math.floor(v).toLocaleString();
+    if (v >= target) clearInterval(t);
+  }, 16);
+}
+const co = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { runCounter(e.target); co.unobserve(e.target); } });
+}, { threshold: 0.5 });
+document.querySelectorAll('.counter').forEach(el => co.observe(el));
+
+/* ── billing toggle ── */
+const tgl = document.getElementById('tgl');
+let annual = false;
+tgl.addEventListener('click', () => {
+  annual = !annual;
+  tgl.classList.toggle('on', annual);
+  tgl.setAttribute('aria-checked', annual);
+  document.getElementById('lbMonthly').classList.toggle('active', !annual);
+  document.getElementById('lbAnnual').classList.toggle('active', annual);
+  document.querySelectorAll('.pc-amt').forEach(el => {
+    const v = annual ? el.dataset.a : el.dataset.m;
+    if (v !== undefined) el.textContent = v;
   });
 });
 
-// ── Testimonials slider
+/* ── testimonials slider ── */
 let tIdx = 0;
-const cards = document.querySelectorAll('.tcard');
-const dots = document.querySelectorAll('.tdot');
-function showSlide(n) {
-  tIdx = (n + cards.length) % cards.length;
-  cards.forEach((c, i) => c.classList.toggle('tcard-active', i === tIdx));
-  dots.forEach((d, i) => d.classList.toggle('tdot-active', i === tIdx));
+const tcards = document.querySelectorAll('.t-card');
+const tdots  = document.querySelectorAll('.tdot');
+function showT(n) {
+  tIdx = (n + tcards.length) % tcards.length;
+  tcards.forEach((c, i) => c.classList.toggle('visible', i === tIdx));
+  tdots.forEach((d, i) => d.classList.toggle('on', i === tIdx));
 }
-showSlide(0);
-document.getElementById('tNext').addEventListener('click', () => showSlide(tIdx + 1));
-document.getElementById('tPrev').addEventListener('click', () => showSlide(tIdx - 1));
-dots.forEach(d => d.addEventListener('click', () => showSlide(parseInt(d.dataset.i))));
-// Auto-advance
-setInterval(() => showSlide(tIdx + 1), 5000);
+showT(0);
+document.getElementById('tNext').addEventListener('click', () => showT(tIdx + 1));
+document.getElementById('tPrev').addEventListener('click', () => showT(tIdx - 1));
+tdots.forEach(d => d.addEventListener('click', () => showT(+d.dataset.i)));
+setInterval(() => showT(tIdx + 1), 5000);
 
-// ── FAQ accordion
+/* ── FAQ ── */
 document.querySelectorAll('.faq-q').forEach(btn => {
   btn.addEventListener('click', () => {
     const item = btn.parentElement;
-    const isOpen = item.classList.contains('open');
-    // close all
-    document.querySelectorAll('.faq-item').forEach(i => {
-      i.classList.remove('open');
-      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
-    });
-    if (!isOpen) {
-      item.classList.add('open');
-      btn.setAttribute('aria-expanded', 'true');
-    }
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
   });
 });
 
-// ── Video modal
+/* ── video modal ── */
 document.getElementById('playDemo').addEventListener('click', () => {
-  document.getElementById('videoModal').classList.add('show');
+  document.getElementById('modal').classList.add('show');
   document.body.style.overflow = 'hidden';
 });
+function closeModal() { document.getElementById('modal').classList.remove('show'); document.body.style.overflow = ''; }
 document.getElementById('modalClose').addEventListener('click', closeModal);
-document.getElementById('videoModal').addEventListener('click', e => {
-  if (e.target === document.getElementById('videoModal')) closeModal();
-});
-function closeModal() {
-  document.getElementById('videoModal').classList.remove('show');
-  document.body.style.overflow = '';
-}
+document.getElementById('modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-// ── CTA email form
-document.getElementById('ctaSubmit').addEventListener('click', () => {
+/* ── CTA form ── */
+document.getElementById('ctaBtn').addEventListener('click', () => {
   const email = document.getElementById('ctaEmail').value.trim();
   const msg = document.getElementById('ctaMsg');
-  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  if (!emailRe.test(email)) {
+  const btn = document.getElementById('ctaBtn');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     msg.textContent = '⚠ Please enter a valid work email.';
     msg.style.color = '#f43f5e';
-    document.getElementById('ctaEmail').style.borderColor = '#f43f5e';
     return;
   }
   document.getElementById('ctaEmail').value = '';
-  document.getElementById('ctaEmail').style.borderColor = '';
   msg.textContent = '🎉 Check your inbox — your free account is ready!';
   msg.style.color = '#10b981';
-  document.getElementById('ctaSubmit').textContent = '✓ Done!';
-  document.getElementById('ctaSubmit').style.background = '#10b981';
-  document.getElementById('ctaSubmit').style.borderColor = '#10b981';
+  btn.textContent = '✓ Done!';
+  btn.style.background = '#10b981';
   setTimeout(() => {
     msg.textContent = 'No credit card required · Free forever plan available';
     msg.style.color = '';
-    document.getElementById('ctaSubmit').innerHTML = 'Get Started Free <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
-    document.getElementById('ctaSubmit').style.background = '';
-    document.getElementById('ctaSubmit').style.borderColor = '';
+    btn.textContent = 'Get Started Free →';
+    btn.style.background = '';
   }, 4000);
 });
 document.getElementById('ctaEmail').addEventListener('keydown', e => {
-  if (e.key === 'Enter') document.getElementById('ctaSubmit').click();
+  if (e.key === 'Enter') document.getElementById('ctaBtn').click();
 });
 
-// ── Back to top
-document.getElementById('backTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+/* ── back to top ── */
+document.getElementById('btt').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 </script>
 </body>
 </html>
