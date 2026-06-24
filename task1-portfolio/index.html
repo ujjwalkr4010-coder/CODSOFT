@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Ujjwal Kumar — Full Stack Developer</title>
+<meta name="description" content="Ujjwal Kumar — Software Developer, Full Stack, Java & Python. BCA student at DBS Global University."/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="ldr-inner">
+    <svg class="ldr-svg" viewBox="0 0 64 64">
+      <defs>
+        <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#e879f9"/>
+          <stop offset="100%" stop-color="#38bdf8"/>
+        </linearGradient>
+      </defs>
+      <circle class="ldr-bg" cx="32" cy="32" r="26"/>
+      <circle class="ldr-arc" cx="32" cy="32" r="26"/>
+    </svg>
+    <span class="ldr-monogram">UK</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-wrap">
+    <a href="#home" class="nav-logo">ujjwal<span>.dev</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"     class="nl" data-s="home">Home</a>
+      <a href="#about"    class="nl" data-s="about">About</a>
+      <a href="#skills"   class="nl" data-s="skills">Skills</a>
+      <a href="#projects" class="nl" data-s="projects">Projects</a>
+      <a href="#certs"    class="nl" data-s="certs">Certs</a>
+      <a href="#contact"  class="nl nl-cta" data-s="contact">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-wrap">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+      <p class="hero-greeting">Hi there, I'm</p>
+      <h1 class="hero-name">Ujjwal <span class="grad-name">Kumar</span></h1>
+      <p class="hero-role">
+        <span class="role-static">Software Developer — </span>
+        <span class="role-cycler" id="roleCycler">Full Stack</span>
+        <span class="role-cursor" aria-hidden="true">|</span>
+      </p>
+      <p class="hero-bio">
+        BCA student at DBS Global University, Dehradun.
+        <strong>HCL Tech</strong> certified in AI/ML &amp; Data Analytics.
+        Shipping production apps with Java, React &amp; Node.js.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">
+          View My Work
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="Ujjwal-Resume.pdf" download="Ujjwal-Kumar-Resume.pdf" class="btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs"><strong>2+</strong><span>Projects</span></div>
+        <div class="hs-div"></div>
+        <div class="hs"><strong>4</strong><span>Certifications</span></div>
+        <div class="hs-div"></div>
+        <div class="hs"><strong>7.22</strong><span>CGPA</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: clean photo only, nothing overlapping -->
+    <div class="hero-right">
+      <div class="hero-photo-frame">
+        <img src="profile.jpg" alt="Ujjwal Kumar" class="hero-photo"/>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">About Me</span>
+      <h2 class="sec-title rv">The person behind the code</h2>
+    </div>
+    <div class="about-grid">
+
+      <!-- photo col — chips sit BELOW the frame -->
+      <div class="abt-left rv">
+        <div class="abt-frame">
+          <img src="profile.jpg" alt="Ujjwal Kumar" class="abt-photo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="abt-fallback">UK</div>
+        </div>
+        <div class="abt-chips">
+          <span class="info-chip">🎓 BCA · DBS Global University</span>
+          <span class="info-chip">🏀 Basketball Club Member</span>
+          <span class="info-chip">📍 Ramgarh, Jharkhand</span>
+        </div>
+        <div class="abt-socials">
+          <a href="https://www.linkedin.com/in/ujjwal-kumar-993068369/" target="_blank" rel="noopener" class="soc-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/ujjwalkr4010-coder" target="_blank" rel="noopener" class="soc-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- text col -->
+      <div class="abt-right rv">
+        <p class="abt-p">I'm a <strong>3rd-year BCA student</strong> at DBS Global University, Dehradun — building full-stack web applications and exploring data analytics on the side. I write clean, maintainable code and obsess over user experience.</p>
+        <p class="abt-p"><strong>HCL Tech certified</strong> in AI, Machine Learning, Data Analytics &amp; Design Thinking. I've shipped production projects using Java Servlets, Hibernate ORM, React.js and Node.js, and I'm actively seeking a software developer internship.</p>
+        <div class="meta-grid">
+          <div class="meta-item"><span class="meta-icon">🎓</span><div><small>University</small><strong>DBS Global University, Dehradun</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">📅</span><div><small>Degree</small><strong>BCA · 2024–2027</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">🏆</span><div><small>CGPA</small><strong>7.22 / 10.0</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">💼</span><div><small>Status</small><strong>Seeking Internship</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">✉️</span><div><small>Email</small><strong>ujjwal.kumar.official16@gmail.com</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">📞</span><div><small>Phone</small><strong>+91 7321098312</strong></div></div>
+        </div>
+        <a href="#contact" class="btn-primary">Let's connect →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section sec-alt" id="skills">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Skills</span>
+      <h2 class="sec-title rv">Technologies &amp; tools</h2>
+    </div>
+    <div class="sk-cards rv">
+      <div class="sk-card">
+        <div class="sk-card-hd"><span>💻</span><h3>Languages</h3></div>
+        <ul>
+          <li><i style="--dot:#f89820"></i>Java</li>
+          <li><i style="--dot:#3572a5"></i>Python</li>
+          <li><i style="--dot:#f7df1e"></i>JavaScript</li>
+          <li><i style="--dot:#6366f1"></i>C / C++</li>
+        </ul>
+      </div>
+      <div class="sk-card">
+        <div class="sk-card-hd"><span>🌐</span><h3>Web Tech</h3></div>
+        <ul>
+          <li><i style="--dot:#61dafb"></i>React.js</li>
+          <li><i style="--dot:#68a063"></i>Node.js</li>
+          <li><i style="--dot:#e34c26"></i>HTML5 / CSS3</li>
+          <li><i style="--dot:#ff6b6b"></i>REST APIs</li>
+        </ul>
+      </div>
+      <div class="sk-card">
+        <div class="sk-card-hd"><span>🗄️</span><h3>Database</h3></div>
+        <ul>
+          <li><i style="--dot:#4479a1"></i>MySQL</li>
+          <li><i style="--dot:#4db33d"></i>MongoDB</li>
+          <li><i style="--dot:#f89820"></i>JDBC</li>
+          <li><i style="--dot:#a78bfa"></i>Hibernate ORM</li>
+        </ul>
+      </div>
+      <div class="sk-card">
+        <div class="sk-card-hd"><span>🛠️</span><h3>Tools</h3></div>
+        <ul>
+          <li><i style="--dot:#f05032"></i>Git / GitHub</li>
+          <li><i style="--dot:#2496ed"></i>Docker</li>
+          <li><i style="--dot:#3ecf8e"></i>Supabase</li>
+          <li><i style="--dot:#f6821f"></i>Cloudflare / Render</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sk-bars rv">
+      <h3 class="sk-bars-title">Proficiency</h3>
+      <div class="bars-list">
+        <div class="bar-row"><span class="bar-label">Java</span><div class="bar-track"><div class="bar-fill" style="width:90%;--bc:#e879f9"></div></div><span class="bar-pct">90%</span></div>
+        <div class="bar-row"><span class="bar-label">Python</span><div class="bar-track"><div class="bar-fill" style="width:80%;--bc:#38bdf8"></div></div><span class="bar-pct">80%</span></div>
+        <div class="bar-row"><span class="bar-label">JavaScript</span><div class="bar-track"><div class="bar-fill" style="width:82%;--bc:#a3e635"></div></div><span class="bar-pct">82%</span></div>
+        <div class="bar-row"><span class="bar-label">React.js</span><div class="bar-track"><div class="bar-fill" style="width:78%;--bc:#61dafb"></div></div><span class="bar-pct">78%</span></div>
+        <div class="bar-row"><span class="bar-label">Node.js</span><div class="bar-track"><div class="bar-fill" style="width:75%;--bc:#68a063"></div></div><span class="bar-pct">75%</span></div>
+        <div class="bar-row"><span class="bar-label">MySQL</span><div class="bar-track"><div class="bar-fill" style="width:85%;--bc:#4479a1"></div></div><span class="bar-pct">85%</span></div>
+      </div>
+      <div class="concept-tags">
+        <span>OOP</span><span>DSA</span><span>Agile</span><span>SDLC</span>
+        <span>REST</span><span>RBAC</span><span>MVC</span><span>Debugging</span><span>API Integration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Projects</span>
+      <h2 class="sec-title rv">Things I've shipped</h2>
+    </div>
+
+    <article class="proj-card rv">
+      <div class="proj-visual pv-fuchsia">
+        <div class="pv-number">01</div>
+        <div class="pv-emoji">🏫</div>
+        <a href="https://21602118.otms.pages.dev/" target="_blank" rel="noopener" class="pv-live-badge">● Live</a>
+      </div>
+      <div class="proj-body">
+        <div class="proj-tags"><span>Full Stack</span><span>Web App</span><span>RBAC</span></div>
+        <h3>Online Tuition Management System</h3>
+        <p>Full-stack platform automating student registration, class scheduling, attendance tracking, and fee management. Reduced admin workload <strong>~70%</strong> through RBAC with distinct Admin, Teacher &amp; Student dashboards, backed by RESTful APIs built on Node.js and Java Servlets.</p>
+        <div class="proj-stack">
+          <code>JavaScript</code><code>Java</code><code>Node.js</code><code>Servlet</code><code>Hibernate</code><code>MySQL</code><code>HTML5 / CSS3</code>
+        </div>
+        <div class="proj-links">
+          <a href="https://21602118.otms.pages.dev/" target="_blank" rel="noopener" class="btn-primary btn-sm">View Live ↗</a>
+          <a href="https://github.com/ujjwalkr4010-coder/ONLINE-TUTION-MANAGEMENT-SYSTEM" target="_blank" rel="noopener" class="btn-ghost btn-sm">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-card rv">
+      <div class="proj-visual pv-sky">
+        <div class="pv-number">02</div>
+        <div class="pv-emoji">🏥</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-tags"><span>Java</span><span>Full Stack</span><span>OOP</span></div>
+        <h3>Hospital Management System</h3>
+        <p>Comprehensive application handling patient records, doctor appointments, billing, and department management. Built with OOP design patterns — inheritance, encapsulation, and polymorphism — for a modular, maintainable, scalable architecture.</p>
+        <div class="proj-stack">
+          <code>Java</code><code>MySQL</code><code>JDBC</code><code>OOP</code><code>DSA</code>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/ujjwalkr4010-coder/hospital-management-system" target="_blank" rel="noopener" class="btn-primary btn-sm">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section sec-alt" id="certs">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Credentials</span>
+      <h2 class="sec-title rv">Certifications</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card rv">
+        <div class="cert-band" style="background:linear-gradient(90deg,#4c1d95,#7c3aed)"></div>
+        <div class="cert-body">
+          <span class="cert-icon">🤖</span>
+          <h4>Artificial Intelligence &amp; Machine Learning</h4>
+          <p>HCL Tech · 2025</p>
+          <span class="cert-badge">Certified</span>
+        </div>
+      </div>
+      <div class="cert-card rv">
+        <div class="cert-band" style="background:linear-gradient(90deg,#064e3b,#059669)"></div>
+        <div class="cert-body">
+          <span class="cert-icon">📊</span>
+          <h4>Data Analytics</h4>
+          <p>HCL Tech · 2025</p>
+          <span class="cert-badge">Certified</span>
+        </div>
+      </div>
+      <div class="cert-card rv">
+        <div class="cert-band" style="background:linear-gradient(90deg,#0c4a6e,#0284c7)"></div>
+        <div class="cert-body">
+          <span class="cert-icon">💡</span>
+          <h4>Design Thinking</h4>
+          <p>HCL Tech · 2025</p>
+          <span class="cert-badge">Certified</span>
+        </div>
+      </div>
+      <div class="cert-card rv">
+        <div class="cert-band" style="background:linear-gradient(90deg,#7c2d12,#ea580c)"></div>
+        <div class="cert-body">
+          <span class="cert-icon">🔢</span>
+          <h4>Numerical Root Finding — Python &amp; MATLAB</h4>
+          <p>Alison · 2025</p>
+          <span class="cert-badge">Certified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section class="section resume-sec" id="resume">
+  <div class="wrap">
+    <div class="resume-card rv">
+      <div class="resume-card-bar"></div>
+      <div class="resume-inner">
+        <div class="resume-left">
+          <span class="chip">Resume</span>
+          <h2>Want the full picture?</h2>
+          <p>Download my resume — education, projects, skills &amp; HCL Tech certifications all in one page.</p>
+          <div class="resume-btns">
+            <a href="Ujjwal-Resume.pdf" download="Ujjwal-Kumar-Resume.pdf" class="btn-primary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <a href="Ujjwal-Resume.pdf" target="_blank" rel="noopener" class="btn-ghost">Open in Browser ↗</a>
+          </div>
+        </div>
+        <div class="resume-stats">
+          <div class="rs-box rv"><strong>BCA</strong><span>Degree</span></div>
+          <div class="rs-box rv"><strong>7.22</strong><span>CGPA</span></div>
+          <div class="rs-box rv"><strong>4</strong><span>Certs</span></div>
+          <div class="rs-box rv"><strong>2+</strong><span>Projects</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="chip">Contact</span>
+      <h2 class="sec-title rv">Let's build something together</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-left rv">
+        <p class="contact-intro">Actively looking for internship roles in software development. If you have a role, project, or just want to talk — reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:ujjwal.kumar.official16@gmail.com" class="contact-row">
+            <div class="cr-icon" style="--ic:#e879f9">✉️</div>
+            <div class="cr-text"><span>Email</span><strong>ujjwal.kumar.official16@gmail.com</strong></div>
+            <svg class="cr-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:+917321098312" class="contact-row">
+            <div class="cr-icon" style="--ic:#a3e635">📞</div>
+            <div class="cr-text"><span>Phone</span><strong>+91 7321098312</strong></div>
+            <svg class="cr-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ujjwal-kumar-993068369/" target="_blank" rel="noopener" class="contact-row">
+            <div class="cr-icon" style="--ic:#38bdf8">💼</div>
+            <div class="cr-text"><span>LinkedIn</span><strong>ujjwal-kumar-993068369</strong></div>
+            <svg class="cr-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://github.com/ujjwalkr4010-coder" target="_blank" rel="noopener" class="contact-row">
+            <div class="cr-icon" style="--ic:#f1f5f9">🐙</div>
+            <div class="cr-text"><span>GitHub</span><strong>ujjwalkr4010-coder</strong></div>
+            <svg class="cr-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form rv" onsubmit="handleForm(event)">
+        <div class="form-row">
+          <label><small>Your Name</small><input type="text" name="name" placeholder="Jane Smith" required/></label>
+          <label><small>Your Email</small><input type="email" name="email" placeholder="jane@co.com" required/></label>
+        </div>
+        <label><small>Subject</small><input type="text" name="subject" placeholder="Internship / Collaboration"/></label>
+        <label><small>Message</small><textarea name="message" rows="5" placeholder="What's on your mind..." required></textarea></label>
+        <button type="submit" class="btn-primary btn-full">
+          Send Message
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <span class="footer-logo">ujjwal<span>.dev</span></span>
+      <p class="footer-copy">© 2026 Ujjwal Kumar · Ramgarh, Jharkhand · Built with HTML &amp; CSS</p>
+      <a href="#home" class="footer-top" aria-label="Back to top">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load', () => setTimeout(() => document.getElementById('loader').classList.add('gone'), 900));
+
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60), { passive: true });
+
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => { navLinks.classList.toggle('open'); burger.classList.toggle('open'); });
+document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); burger.classList.remove('open'); }));
+
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  document.querySelectorAll('.nl').forEach(a => a.classList.toggle('active', a.dataset.s === current));
+}, { passive: true });
+
+const roles = ['Full Stack', 'Java Developer', 'Python Developer', 'React Developer', 'Software Engineer'];
+let ri = 0;
+const cycler = document.getElementById('roleCycler');
+setInterval(() => {
+  cycler.style.opacity = '0'; cycler.style.transform = 'translateY(-6px)';
+  setTimeout(() => { ri = (ri + 1) % roles.length; cycler.textContent = roles[ri]; cycler.style.opacity = '1'; cycler.style.transform = 'translateY(0)'; }, 250);
+}, 2600);
+
+const ro = new IntersectionObserver(entries => entries.forEach((e, i) => {
+  if (e.isIntersecting) { setTimeout(() => e.target.classList.add('in'), i * 60); ro.unobserve(e.target); }
+}), { threshold: 0.07 });
+document.querySelectorAll('.rv').forEach(el => ro.observe(el));
+
+function handleForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const orig = btn.innerHTML;
+  btn.innerHTML = '✓ Message Sent!'; btn.style.background = '#16a34a'; btn.disabled = true;
+  setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
+}
+</script>
+</body>
+</html>

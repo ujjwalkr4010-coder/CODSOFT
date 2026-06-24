@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebDev Projects — Build a Stunning Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">&#60;/&#62;</span> WebDev Projects
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"     class="nl">Home</a>
+        <a href="#features" class="nl">Features</a>
+        <a href="#learn"    class="nl">Learn</a>
+        <a href="#demo"     class="nl">Demo</a>
+        <a href="#contact"  class="nl nl-cta">Contact</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hb-blob hb-b1"></div>
+      <div class="hb-blob hb-b2"></div>
+      <div class="hb-grid"></div>
+    </div>
+    <div class="hero-wrap">
+
+      <!-- left -->
+      <div class="hero-left">
+        <div class="hero-tag">
+          <span class="tag-dot"></span> Task 2 — CodSoft Internship
+        </div>
+        <h1 class="hero-h1">
+          Build a Stunning<br/>
+          <span class="h1-accent">Landing Page</span><br/>
+          with HTML &amp; CSS
+        </h1>
+        <p class="hero-sub">
+          A beginner-friendly web development project to practice layout design,
+          sections, spacing, colors, and modern UI styling.
+        </p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn-primary">View Demo</a>
+          <a href="#learn" class="btn-ghost">Start Learning</a>
+        </div>
+        <div class="hero-pills">
+          <span>HTML5</span><span>CSS3</span><span>Flexbox</span>
+          <span>Grid</span><span>Responsive</span>
+        </div>
+      </div>
+
+      <!-- right — illustrated code window -->
+      <div class="hero-right">
+        <div class="code-window">
+          <div class="cw-bar">
+            <span class="cw-dot cw-red"></span>
+            <span class="cw-dot cw-yellow"></span>
+            <span class="cw-dot cw-green"></span>
+            <span class="cw-title">index.html</span>
+          </div>
+          <div class="cw-body">
+            <p><span class="ct-tag">&lt;!DOCTYPE</span> <span class="ct-attr">html</span><span class="ct-tag">&gt;</span></p>
+            <p><span class="ct-tag">&lt;html</span> <span class="ct-attr">lang</span>=<span class="ct-str">"en"</span><span class="ct-tag">&gt;</span></p>
+            <p class="cw-indent"><span class="ct-tag">&lt;head&gt;</span></p>
+            <p class="cw-indent2"><span class="ct-tag">&lt;title&gt;</span><span class="ct-txt">Landing Page</span><span class="ct-tag">&lt;/title&gt;</span></p>
+            <p class="cw-indent"><span class="ct-tag">&lt;/head&gt;</span></p>
+            <p class="cw-indent"><span class="ct-tag">&lt;body&gt;</span></p>
+            <p class="cw-indent2"><span class="ct-com">&lt;!-- Hero Section --&gt;</span></p>
+            <p class="cw-indent2"><span class="ct-tag">&lt;section</span> <span class="ct-attr">class</span>=<span class="ct-str">"hero"</span><span class="ct-tag">&gt;</span></p>
+            <p class="cw-indent3"><span class="ct-tag">&lt;h1&gt;</span><span class="ct-txt">Hello World</span><span class="ct-tag">&lt;/h1&gt;</span></p>
+            <p class="cw-indent2"><span class="ct-tag">&lt;/section&gt;</span></p>
+            <p class="cw-indent"><span class="ct-tag">&lt;/body&gt;</span></p>
+            <p><span class="ct-tag">&lt;/html&gt;</span></p>
+            <span class="cw-cursor">|</span>
+          </div>
+        </div>
+        <!-- stats below code window -->
+        <div class="hw-stats">
+          <div class="hw-stat"><strong>2</strong><span>Files</span></div>
+          <div class="hw-stat"><strong>100+</strong><span>Lines</span></div>
+          <div class="hw-stat"><strong>4</strong><span>Sections</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── ABOUT PROJECT ── -->
+  <section class="section sec-light" id="learn">
+    <div class="wrap">
+      <div class="about-layout">
+        <div class="about-text">
+          <span class="eyebrow">// About the Project</span>
+          <h2 class="sec-h2">Landing Page Project</h2>
+          <p class="sec-p">
+            A landing page is one of the best beginner web development projects because it
+            helps you apply the fundamentals of HTML and CSS in a practical way. While building
+            it, you learn how to create sections, organize content, align elements properly,
+            work with spacing, and design visually appealing layouts.
+          </p>
+          <p class="sec-p">
+            It also improves your understanding of colors, typography, buttons, boxes, and
+            overall page structure. Most importantly, it gives you the freedom to be creative
+            while building a responsive and user-friendly web page.
+          </p>
+          <div class="about-highlights">
+            <div class="ah-item">
+              <span class="ah-num">01</span>
+              <span>Structure your first real webpage with semantic HTML5</span>
+            </div>
+            <div class="ah-item">
+              <span class="ah-num">02</span>
+              <span>Style with modern CSS — flexbox, grid, variables</span>
+            </div>
+            <div class="ah-item">
+              <span class="ah-num">03</span>
+              <span>Make it responsive across all device sizes</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="av-card av-c1">
+            <span>📐</span>
+            <strong>HTML Structure</strong>
+            <p>Semantic layout with header, hero, sections, footer</p>
+          </div>
+          <div class="av-card av-c2">
+            <span>🎨</span>
+            <strong>CSS Styling</strong>
+            <p>Colors, typography, spacing and visual hierarchy</p>
+          </div>
+          <div class="av-card av-c3">
+            <span>📱</span>
+            <strong>Responsive</strong>
+            <p>Adapts beautifully across all screen sizes</p>
+          </div>
+          <div class="av-card av-c4">
+            <span>✨</span>
+            <strong>Animations</strong>
+            <p>Hover effects, transitions and smooth scroll</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ── -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">// What You'll Learn</span>
+        <h2 class="sec-h2">Features &amp; Learning Outcomes</h2>
+        <p class="sec-sub">Four core skills every web developer needs, practised hands-on through this project.</p>
+      </div>
+      <div class="features-grid">
+
+        <div class="feat-card fc-1">
+          <div class="fc-icon">📐</div>
+          <h3>Structured Layouts</h3>
+          <p>Learn how to divide a webpage into meaningful sections such as header, hero, content, and footer — building real page architecture from scratch.</p>
+          <div class="fc-tag">HTML5</div>
+        </div>
+
+        <div class="feat-card fc-2">
+          <div class="fc-icon">🎨</div>
+          <h3>Styling with CSS</h3>
+          <p>Practice spacing, alignment, typography, colors, buttons, shadows, and hover effects — the building blocks of every professional UI.</p>
+          <div class="fc-tag">CSS3</div>
+        </div>
+
+        <div class="feat-card fc-3">
+          <div class="fc-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Understand how to make a landing page adapt beautifully across desktop, tablet, and mobile devices using media queries and flexible layouts.</p>
+          <div class="fc-tag">Responsive</div>
+        </div>
+
+        <div class="feat-card fc-4">
+          <div class="fc-icon">✨</div>
+          <h3>Creative UI Building</h3>
+          <p>Improve design thinking by combining visual hierarchy, clean layouts, and attractive components — turning code into something people actually enjoy using.</p>
+          <div class="fc-tag">UI/UX</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DEMO CTA ── -->
+  <section class="demo-sec" id="demo">
+    <div class="wrap">
+      <div class="demo-card">
+        <div class="demo-bg-dots"></div>
+        <div class="demo-content">
+          <span class="eyebrow" style="color:#fff;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.08)">// Live Project</span>
+          <h2>See the Project Demo</h2>
+          <p>Explore how a simple HTML and CSS project can be transformed into a modern landing page design — structured, styled and ready to ship.</p>
+          <a href="#home" class="btn-white">Click Here ↗</a>
+        </div>
+        <div class="demo-preview">
+          <div class="dp-mock">
+            <div class="dp-bar"><span></span><span></span><span></span></div>
+            <div class="dp-hero"></div>
+            <div class="dp-cards">
+              <div class="dp-card"></div>
+              <div class="dp-card"></div>
+              <div class="dp-card"></div>
+            </div>
+            <div class="dp-footer"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section sec-light" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">// Get in Touch</span>
+        <h2 class="sec-h2">Let's Connect</h2>
+      </div>
+      <div class="contact-strip">
+        <div class="cs-item">
+          <span class="cs-icon">✉️</span>
+          <div>
+            <small>Email</small>
+            <strong>ujjwal.kumar.official16@gmail.com</strong>
+          </div>
+        </div>
+        <div class="cs-item">
+          <span class="cs-icon">💼</span>
+          <div>
+            <small>LinkedIn</small>
+            <strong>ujjwal-kumar-993068369</strong>
+          </div>
+        </div>
+        <div class="cs-item">
+          <span class="cs-icon">🐙</span>
+          <div>
+            <small>GitHub</small>
+            <strong>ujjwalkr4010-coder</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <span class="footer-logo"><span>&#60;/&#62;</span> WebDev Projects</span>
+        <p>© 2026 WebDev Projects. All rights reserved.</p>
+        <nav class="footer-links">
+          <a href="#home">Home</a>
+          <span>|</span>
+          <a href="#demo">Demo</a>
+          <span>|</span>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('solid', window.scrollY > 50);
+    }, { passive: true });
+
+    // Burger
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('navLinks');
+    burger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      burger.classList.toggle('open');
+    });
+    document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+    }));
+
+    // Scroll reveal
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.feat-card, .av-card, .cs-item, .about-text, .about-visual')
+      .forEach(el => { el.classList.add('fade-in'); obs.observe(el); });
+  </script>
+</body>
+</html>
